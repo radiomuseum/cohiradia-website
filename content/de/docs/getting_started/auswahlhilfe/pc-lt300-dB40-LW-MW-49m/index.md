@@ -9,7 +9,7 @@ description: >
     Auswahl für < 100€ (exklusive PC), max. SNR bei 29 gleich starken Trägern 40dB, Bandbreite begrenzt auf LW, MW und 49m SW
 ---
 
-**Diese Option ist tatsächlich für < 100€ (excl. PC) erwerbbar>:**
+**Diese Option ist tatsächlich für < 100€ (excl. PC) erwerbbar:**
 
 **Vorteile:**
 

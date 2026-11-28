@@ -6,20 +6,22 @@ _build:
   render: always
 ---
 
-## COHI-Player als Python-Version für LINUX installieren
+## COHI-Player unter Linux installieren (Installer)
 
-Sie können den COHI-Player aus dem [Quellcode auf GitHub](https://github.com/CPG-Archive/COHI-Player-Universal) installieren. Laden Sie dazu das Release herunter bzw. klonen Sie das Repository in ein Verzeichnis Ihrer Wahl und befolgen Sie die Installationsanleitung im Abschnitt „Installation“ der [README-Datei](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md). Sie umfasst im Wesentlichen
-
-* die Installation einiger Systempakete (u. a. PyQt5, ffmpeg und – für den fl2k-Dongle – osmo-fl2k),
-* die Installation der Python-Pakete aus `requirements.txt` und
-* das Kompilieren der C++-Tools mit `make` (nötig für die Webradio-Stream-Betriebsarten und den fl2k-Dongle).
-
-Gestartet wird das Programm im Programmverzeichnis mit
+Der Installer `cohi_player_setup.py` richtet den COHI-Player auf Debian- bzw. Ubuntu-basierten Linux-PCs mit Desktop ein. Öffnen Sie ein Terminal und geben Sie ein:
 
 ```bash
-python3 cohi_player_main.py
+wget https://raw.githubusercontent.com/CPG-Archive/COHI-Player-Universal/master/installer/cohi_player_setup.py
+python3 cohi_player_setup.py
 ```
 
-Die Leistungsfähigkeit auf einem PC hängt stark von der eingebauten CPU ab.
+* Starten Sie den Installer als normaler Benutzer, **nicht mit `sudo`**; er fragt selbst nach Administratorrechten, wenn sie benötigt werden. Mit der Eingabetaste übernehmen Sie die Vorgaben.
+* Im Fenster *COHI-Player Setup* wählen Sie im Block *COHI-Player* das Installationsverzeichnis (Standard `~/COHIRADIA`) und die Art der Python-Installation (auf dem PC ist eine eigene virtuelle Umgebung voreingestellt). Lassen Sie *Desktop-Icons* und *C++-Tools* angehakt. Die Option *osmo-fl2k-Treiber* kreuzen Sie nur an, wenn Sie den fl2k-Dongle verwenden.
+* Im Block *Optionale Erweiterungen* können Sie Beispieldateien herunterladen und den AMWaveSynthPropagationSimulator mitinstallieren.
+* Nach dem Klick auf *Installieren* liegen die Icons **COHI-Player**, **Config COHI** und **COHI Update** auf dem Desktop und im Startmenü. Zum Schluss bietet der Installer an, *Config COHI* für die Grundeinstellungen zu starten.
+
+**Updates:** Doppelklick auf das Icon **COHI Update** (oder `python3 ~/COHIRADIA/cohi_player_setup.py --update`). Kreuzen Sie nach jedem Update die Option *C++-Tools* wieder an.
+
+Eine manuelle Installation ohne Installer ist in der [README-Datei](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md) im Abschnitt „Manual installation“ beschrieben. Die Leistungsfähigkeit auf einem PC hängt stark von der eingebauten CPU ab.
 
 **Bei speziellen Fragen zum COHI-Player wenden Sie sich bitte an Claus Peter Gallenmiller: [E-Mail](mailto:cpg-radio@gmx.de).**

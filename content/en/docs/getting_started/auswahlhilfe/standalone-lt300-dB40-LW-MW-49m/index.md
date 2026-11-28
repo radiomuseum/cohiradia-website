@@ -26,7 +26,7 @@ currently none
 
 * only 8 bit resolution, therefore SNR limited, but sufficient for most LW and MW bands as well as SW 49m
 * data rate limited by USB port; max. usable frequency is limited depending on operating system, for details see ['here']({{< relref "/docs/documentation/Testberichte/OSMO_fl2k_Frequenzabdeckung/_index.md" >}})
-* higher computing power required on the PC than with FPGA-based systems
+* higher computing power required on the Raspberry Pi than with FPGA-based systems
 * only USB/VGA dongles with Fresco chipset supported, availability limited due to end of production, future uncertain.
 
 **Software support:**

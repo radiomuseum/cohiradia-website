@@ -6,6 +6,6 @@ _build:
   render: always
 ---
 
-## Everything is now fully installed.
+## The installation is now complete.
 
-The individual components can now be connected, after which the system is ready for operation.
+The individual components can now be connected to each other; after that the system is ready for operation.

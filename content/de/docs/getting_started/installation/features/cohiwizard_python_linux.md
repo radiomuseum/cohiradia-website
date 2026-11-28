@@ -6,9 +6,21 @@ _build:
   render: always
 ---
 
+## COHIWizard unter Linux installieren
 
-## Software als Python-Version für LINUX installieren
+Getestet wurde die Installation mit Debian 12 und 13 auf x86_64-PCs. Benötigt wird das System-Python 3.10 – 3.13.
 
-Für die Installation klonen Sie bitte das [Repository von Github](https://github.com/hermy-sf/COHIWizard/tree/main) und folgen den Anweisungen in der README-Datei unter 'Method B'.
-Achtung: Diese Software-Version wird nur empfohlen, wenn Sie etwas Erfahrung mit Github und Python haben. 
+1. Öffnen Sie ein Terminal, laden Sie das Setup-Tool herunter und starten Sie es:
 
+```bash
+wget https://raw.githubusercontent.com/hermy-sf/COHIWizard/cohiwizard_v2.3/sources/cohi_setup.py
+python3 cohi_setup.py
+```
+
+2. Das Setup-Tool fragt nach dem Installationsverzeichnis (Standard `~/COHIWizard`), richtet eine virtuelle Python-Umgebung ein, installiert die Python-Pakete und öffnet das Fenster *COHIWizard setup*.
+3. Wählen Sie die Module und Gerätetreiber aus (empfohlen: Universal-Treiber) und klicken Sie auf *Install / apply changes*. Fehlende Systempakete (python3-venv, ffmpeg, osmo-fl2k, udev-Regeln für den fl2k-Dongle und den ADALM2000) installiert das Setup-Tool nach einer Rückfrage mit apt; die Administratorrechte werden dabei über sudo bzw. pkexec abgefragt.
+4. Gestartet wird der COHIWizard über den Menüeintrag *COHIWizard* oder mit `COHIWizard.sh` im Installationsverzeichnis.
+
+**Updates, zusätzliche Module oder Treiber:** `COHIWizard_setup.sh` im Installationsverzeichnis starten oder im COHIWizard das Menü *Setup → Install / remove modules and drivers ...* verwenden. Ohne grafische Oberfläche lässt sich das Setup-Tool auch auf der Kommandozeile bedienen (`python3 cohi_setup.py --help`).
+
+Details finden Sie im [Benutzerhandbuch v2.3](https://github.com/hermy-sf/COHIWizard/blob/cohiwizard_v2.3/documentation/User_Manual_COHIWizard_v2.3_en.pdf) (englisch).

@@ -6,7 +6,7 @@ _build:
   list: never
   render: always
 description: >
-    Selection for > 500€ (excluding PC), max. SNR with 29 equally strong carriers approx. 50dB, suitable for LW, MW and SW 49m at favorable sampling rates
+    Selection for < 300€ (excluding PC), max. SNR with 29 equally strong carriers approx. 50dB, suitable for LW, MW and SW 49m at favorable sampling rates
 ---
 
 Note: This variant has been tested least so far, therefore little experience available.
@@ -31,5 +31,5 @@ currently none
 
 COHIWizard
 
-Technical evaluation unfortunately not yet available.
+For technical evaluation see ['Test Reports on the ADALM2000']({{< relref "/docs/documentation/Testberichte/ADALM2000/_index.md" >}}).
 

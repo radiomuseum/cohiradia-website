@@ -1,5 +1,5 @@
 ---
-title: Raspberry-Pi + fl2k-Dongle + Linux + COHIWizard Python
+title: Raspberry Pi 5 + fl2k-Dongle + Linux + COHIWizard Python
 linkTitle: Raspberry-Pi / fl2k-Dongle / Linux / COHIWizard Python
 date: 2026-01-28
 weight: 14
@@ -9,6 +9,10 @@ _build:
 description: >
   Installation guide for: Raspberry-Pi with fl2k dongle under Linux with COHIWizard Python
 features:
+  - bom_title
+  - bom_raspi
+  - bom_fl2k
+  - bom_common
   - step_1
   - Preface_Raspi_Wizard
   - Raspberry5_SDcard
@@ -21,6 +25,3 @@ features:
   - finish
 ---
 
-<!-- This combination is temporarily disabled in the installation guide (see layouts/shortcodes/installation-guide.html) until testing is complete. -->
-
-**Note:** This configuration is currently being tested.

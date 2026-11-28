@@ -51,7 +51,11 @@ Besides a few small changes (e.g. a monitor for the currently playing spectrum) 
 
 ### COHIWizard 2.2 (stable version until the end of 2026)
 
-This version was supported until the end of 2026 and already had a well-structured driver concept. If you are using a local Git repository and the source codes, you can still access the relevant branch [cohiwizard_v2.2](https://github.com/hermy-sf/COHIWizard/tree/cohiwizard_v2.2).
+This version was supported until the end of 2026 and already had a well-structured driver concept. The last Windows version (exe, v2.2.6) can be downloaded as a zip file:
+
+<img src="https://cohiradia.radiomuseum.org/download/software/COHIWizard_V2.1.1_Screenshot.PNG" width="400" height="200" /> [<img src="https://cohiradia.radiomuseum.org/download/software/Button_Download.PNG" width="200" height="70" />](https://cohiradia.radiomuseum.org/download/software/COHIWizard_v2.2.6.zip)
+
+If you are using a local Git repository and the source codes, you can still access the relevant branch [cohiwizard_v2.2](https://github.com/hermy-sf/COHIWizard/tree/cohiwizard_v2.2).
 
 # LINUX
 <a id="linux"></a>
@@ -64,7 +68,7 @@ If you use a local git, then you can also access the [branch cohiwizard_v2.2](ht
 
 <a id="experimentelleV"></a>
 
-# Newest experimental version: COHIWizard 2.2.x
+# COHIWizard 2.2.0 (experimental version at that time)
 
 <img src="https://cohiradia.radiomuseum.org/download/software/COHIWizard_V2.1.1_Screenshot.PNG" width="400" height="200" /> [<img src="https://cohiradia.radiomuseum.org/download/software/Button_Download.PNG" width="200" height="70" />](https://cohiradia.radiomuseum.org/download/software/COHIWizard_v2.2.0.zip)
 

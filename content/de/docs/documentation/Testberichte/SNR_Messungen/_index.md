@@ -15,9 +15,9 @@ Für einen N-Bit-Wanler errechnet sich die theoretische SNR zu:
 
 Diese Rechnung bezieht die Nutz-Signalleistung auf die Rauschleistung im gesamten abgetasteten Band.
 
-Für das OSMO-fl2k ergeben sich mit N = 8 theoretisch knapp 50dB SNR bei Vollaussteuerung. Da die Abtastrate typischerweise mit 10MS/s gewählt wird, bezieht sich das gemäß Nyquist-Theorem auf eine nutzbare Bandbreite von max. 5MHz. Die MW-Aufzeichnungen besizten eine Bandbreite von 1.25MHz, daher liegt 4-faches Oversampling vor, was einen SNR-Gewinn von 6dB ermöglicht. Daher sind bei optimaler Aussteuerung mit dem fl2k-System im MW-Band effektiv knapp 56 dB zu erwarten. 
+Für das OSMO-fl2k ergeben sich mit N = 8 theoretisch knapp 50dB SNR bei Vollaussteuerung. Da die Abtastrate typischerweise mit 10MS/s gewählt wird, bezieht sich das gemäß Nyquist-Theorem auf eine nutzbare Bandbreite von max. 5MHz. Die MW-Aufzeichnungen besitzen eine Bandbreite von 1.25MHz, daher liegt 4-faches Oversampling vor, was einen SNR-Gewinn von 6dB ermöglicht. Daher sind bei optimaler Aussteuerung mit dem fl2k-System im MW-Band effektiv knapp 56 dB zu erwarten. 
  
-Für das STEMLAB ergeben sich 86dB Grund-SNR. Bei deutlich höherem Oversampling von 100 (die Abtastrate ist 125MS/s) ergit das einen SNR-Gewinn von 20dB. Daher müsste die SNR effektiv 106dB betragen
+Für das STEMLAB ergeben sich 86dB Grund-SNR. Bei deutlich höherem Oversampling von 100 (die Abtastrate ist 125MS/s) ergibt das einen SNR-Gewinn von 20dB. Daher müsste die SNR effektiv 106dB betragen.
  
 ## Messungen mit SDR (H. Scharfetter):
 

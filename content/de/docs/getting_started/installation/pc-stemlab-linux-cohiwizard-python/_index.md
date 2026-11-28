@@ -8,6 +8,10 @@ _build:
 description: >
   Installationsanleitung für: PC mit STEMLAB Signalwandler unter Linux mit COHIWizard Python
 features:
+  - bom_title
+  - bom_pc
+  - bom_stemlab
+  - bom_common
   - schritt_1
   - stemlab_SDcard_LINUX
   - schritt_2

@@ -6,9 +6,10 @@ _build:
   render: always
 ---
 
+## ADALM2000 anschließen
 
-## Installation des Treibers für ADALM2000:
+Die vom ADALM2000 benötigte Bibliothek libm2k installiert das Setup-Tool automatisch, sobald ein ADALM2000-Treiber ausgewählt ist (Linux: die libm2k-Bibliothek und eine udev-Regel). Nur wenn das fehlschlägt, installieren Sie libm2k bitte manuell von der [Release-Seite auf GitHub](https://github.com/analogdevicesinc/libm2k/releases). Schließen Sie den ADALM2000 danach per USB an den PC an.
 
-Um den ADALM2000 am PC zu betreiben, muss die libm2k installiert werden. [Unter dieser Seite](https://wiki.analog.com/university/tools/m2k/libm2k/libm2k#windows) findet man die entsprechenden Anleitungen für verschiedene Betriebssysteme.
+**Wichtig: externer Tiefpass.** Der ADALM2000 hat am DAC-Ausgang keine guten Anti-Aliasing-Filter. Die entstehenden Spiegelfrequenzen liegen zwar oberhalb des abgespielten Bandes, können im Radio aber Störgeräusche verursachen. Schalten Sie daher einen Tiefpass mit einer Grenzfrequenz von etwa 1,7 – 1,8 MHz (Ende des Mittelwellenbandes) zwischen den Ausgang des ADALM2000 und das Koppelgerät; gute Erfahrungen gibt es mit einem passiven Butterworth-Filter 4. Ordnung.
 
-Da die Option ADALM2000 außer durch das COHIRADIA-Team bis dato erst von einem Nutzer nachweislich getestet wurde, liegt nur begrenzte Erfahrung zu Problemen bei der Installation vor. Grundsätzlich konnten aber sowohl unter Windows10 als auch unter Debian 12/13 die Treiber erfolgreich installiert werden. Hier gibt es einen [ersten Testbericht](../../../documentation/Testberichte/ADALM2000.html) zur Performance.
+Messungen und Erfahrungen finden Sie in den [Test-Reports zum ADALM2000](/de/docs/documentation/testberichte/adalm2000/).

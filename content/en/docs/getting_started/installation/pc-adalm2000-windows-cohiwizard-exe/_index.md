@@ -1,17 +1,20 @@
 ---
-title: PC + STEMLAB + fl2k + COHIWizard exe
+title: PC + ADALM2000 + Windows + COHIWizard (exe)
 date: 2026-01-28
 weight: 10
 _build:
   list: never
   render: always
 description: >
-  Installationsanleitung für: PC mit fl2k Signalwandler unter Windows mit COHIWizard Executable
+  Installation guide for: PC with ADALM2000 signal converter under Windows with COHIWizard (exe)
 features:
+  - bom_title
+  - bom_pc
+  - bom_adalm2000
+  - bom_common
   - step_1
-  - adalm2000_windows
-  - step_2
   - cohiwizard_exe
+  - step_2
+  - adalm2000_windows
   - finish
 ---
-

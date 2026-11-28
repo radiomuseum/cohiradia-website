@@ -8,13 +8,13 @@ description: >
   Auswahlhilfe mit intelligenter Auswahl
 ---
 
-## Gundsätzliches
+## Grundsätzliches
 
 Diese Seite soll das rasche Zusammenstellen der für Sie geeigneten Komponenten ermöglichen. Der unten eingebaute Konfigurator ermöglicht es, je nach gewünschtem Steuercomputer für eine bestimmte Preiskategorie zu ermitteln, welcher Signalwandler für die gewünschten Anforderungen an SNR und abspielbare AM-Bänder verfügbar ist. 
 
 Die gelisteten Signalwandler sind alle mit Transmit-Ausgang und schnellen Digital-Analogwandlern sowie entsprechender Firmware-Unterstützung ausgestattet. Breitbandige Aufzeichnung von AM-Signalen direkt von einer Antenne wird hingegen nicht von allen Geräten unterstützt. Dafür gibt es etliche kommerzielle SDRs, die allerdings häufig wiederum über keinen Transmit-Ausgang verfügen. Diese sind daher nicht Gegenstand dieser Übersicht.
 
-Anmerkung: Wenn ein PC als Steuercomputer benutzt wird, so wird er nicht in die Preisabschätzung einbezogen, da er meist ohnehin vohanden ist. Sollte dies nicht der Fall sein, sind seine Anschaffungskosten hinzuzurechnen. Wenn man eine Stand-alone-Version möchte, die ohne PC auskommt, so wird ein Single-Board-Computer, aktuell der Raspberry-Pi, eingesetzt.
+Anmerkung: Wenn ein PC als Steuercomputer benutzt wird, so wird er nicht in die Preisabschätzung einbezogen, da er meist ohnehin vorhanden ist. Sollte dies nicht der Fall sein, sind seine Anschaffungskosten hinzuzurechnen. Wenn man eine Stand-alone-Version möchte, die ohne PC auskommt, so wird ein Single-Board-Computer, aktuell der Raspberry-Pi, eingesetzt.
 
 Die SNR-Angaben beziehen sich auf den etwaigen maximal erreichbaren theoretischen Wert, wenn man mit 29 dominanten, gleich starken aber vollständig dekorrelierten Trägern im Mittelwellen-Band rechnet. Für die genaue Definition siehe [SNR-Definition](snr_definition.md). Gemessene Daten finden sich in der Rubrik Testberichte unter [SNR-Messungen](/de/docs/documentation/testberichte/snr_messungen/). Grundsätzlich kann man davon ausgehen, dass 40dB für die meisten Anwendungen auf MW und LW ausreichen.
 

@@ -45,7 +45,11 @@ Diese Version beinhaltet neben einigen kleinen Änderungen (z.B. Einbau eines Mo
 
 ### COHIWizard 2.2 (stabile Version bis Ende 2026)
 
-Diese Version wurde bis Ende 2026 gewartet und hatte bereits ein gut aufgebautes Treiberkonzept. Wenn Sie ein lokales GIT und die Source-Codes verwenden, können Sie weiterhin auf den entsprechenden Branch [cohiwizard_v2.2](https://github.com/hermy-sf/COHIWizard/tree/cohiwizard_v2.2) zugreifen. 
+Diese Version wurde bis Ende 2026 gewartet und hatte bereits ein gut aufgebautes Treiberkonzept. Die letzte Windows-Version (exe, v2.2.6) kann als Zip-Datei heruntergeladen werden:
+
+<img src="https://cohiradia.radiomuseum.org/download/software/COHIWizard_V2.1.1_Screenshot.PNG" width="400" height="200" /> [<img src="https://cohiradia.radiomuseum.org/download/software/Button_Download.PNG" width="200" height="70" />](https://cohiradia.radiomuseum.org/download/software/COHIWizard_v2.2.6.zip)
+
+Wenn Sie ein lokales GIT und die Source-Codes verwenden, können Sie weiterhin auf den entsprechenden Branch [cohiwizard_v2.2](https://github.com/hermy-sf/COHIWizard/tree/cohiwizard_v2.2) zugreifen. 
 
 ### RFCorder Version 2.0 (November 2023)
 
@@ -74,7 +78,7 @@ Wenn Sie ein lokales git verwenden, können Sie auch auf den Branch cohiwizard_v
 
 <a id="experimentelleV"></a>
 
-## Neueste experimentelle Version: COHIWizard 2.2.0
+## COHIWizard 2.2.0 (damals experimentelle Version)
 
 <img src="https://cohiradia.radiomuseum.org/download/software/COHIWizard_V2.1.1_Screenshot.PNG" width="400" height="200" /> [<img src="https://cohiradia.radiomuseum.org/download/software/Button_Download.PNG" width="200" height="70" />](https://cohiradia.radiomuseum.org/download/software/COHIWizard_v2.2.0.zip)
 

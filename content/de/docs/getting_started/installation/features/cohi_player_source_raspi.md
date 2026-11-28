@@ -6,8 +6,17 @@ _build:
   render: always
 ---
 
-### Alternative Installation direkt vom Source-Code
+### Alternative: Installation oder Update mit dem Installer
 
-Alternativ können Sie statt des vorbereiteten Images auch eine individuelle Installation direkt vom [Source-Code auf GitHub](https://github.com/CPG-Archive/COHI-Player-Universal) durchführen. Dies kann interessant sein, wenn Sie auf Ihrem Raspberry Pi bereits ein geeignetes OS (Trixie) installiert haben bzw. lediglich ein Update der COHI-Player-Software machen möchten. Die Installationsschritte sind in der [README-Datei](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md) im Abschnitt „Installation“ beschrieben. **Wichtig:** Die mitgelieferten C++-Tools (für die Stream-Betriebsarten und den fl2k) müssen immer auf dem Ziel-Raspberry-Pi selbst kompiliert werden.
+Statt das vorbereitete Image zu verwenden, können Sie den COHI-Player auch mit dem Installer auf einem bereits vorhandenen Raspberry Pi OS (Trixie, mit Desktop) installieren. Öffnen Sie dazu ein Terminal und geben Sie ein:
+
+```bash
+wget https://raw.githubusercontent.com/CPG-Archive/COHI-Player-Universal/master/installer/cohi_player_setup.py
+python3 cohi_player_setup.py
+```
+
+Starten Sie den Installer **nicht mit `sudo`**. Auf dem Raspberry Pi sind die systemweite Installation der Python-Pakete und das Kompilieren der C++-Tools bereits voreingestellt; die Option *osmo-fl2k-Treiber* kreuzen Sie nur für den fl2k-Dongle an. Die Bedeutung aller Optionen ist in der [README-Datei](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md) im Abschnitt „Installation“ beschrieben.
+
+**Update der COHI-Player-Software:** Doppelklick auf das Icon **COHI Update**. Falls es auf Ihrem Image noch fehlt, starten Sie den Installer wie oben. Kreuzen Sie nach jedem Update die Option *C++-Tools* wieder an, denn die C++-Tools müssen immer auf dem Raspberry Pi selbst kompiliert werden.
 
 **Bei speziellen Fragen zur Software für den Raspberry Pi wenden Sie sich bitte an Claus Peter Gallenmiller: [E-Mail](mailto:cpg-radio@gmx.de).**

@@ -6,7 +6,7 @@ _build:
   list: never
   render: always
 description: >
-    Selection for < 300€ (excluding PC), max. SNR with 29 equally strong carriers 90 dB, usable up to 60MHz (all AM bands)
+    Selection for > 300€ (excluding PC), max. SNR with 29 equally strong carriers 90 dB, usable up to 60MHz (all AM bands)
 ---
 
 **Alternative options at this performance level:**

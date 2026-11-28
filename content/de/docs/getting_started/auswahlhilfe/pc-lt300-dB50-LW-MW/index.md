@@ -6,12 +6,12 @@ _build:
   list: never
   render: always
 description: >
-    Auswahl für > 500€ (exklusive PC), max. SNR bei 29 gleich starken Trägern ca 50dB, Einsatz für LW, MW und KW 49m bei günstigen Samplingraten
+    Auswahl für < 300€ (exklusive PC), max. SNR bei 29 gleich starken Trägern ca 50dB, Einsatz für LW, MW und KW 49m bei günstigen Samplingraten
 ---
 
 Hinweis: Diese Variante wurde bisher noch am wenigsten getestet, daher noch wenig Erfahrung.
 
-**alternative Möglichkeiten bei dieser Perfomance:**
+**alternative Möglichkeiten bei dieser Performance:**
 
 aktuell keine
 
@@ -19,7 +19,7 @@ aktuell keine
 
 * Mittlere Preisklasse, < 300€
 * gute SNR-Werte
-* ADALM 2000 auch für anndere Zwecke im Laborbetrieb einsetzbar (einfache Applikationen für Oszilloskop/Signalgenerator/Logikanalysator etc.)
+* ADALM 2000 auch für andere Zwecke im Laborbetrieb einsetzbar (einfache Applikationen für Oszilloskop/Signalgenerator/Logikanalysator etc.)
 
 **Nachteile:**
 
@@ -31,5 +31,5 @@ aktuell keine
 
 COHIWizard
 
-Technische Evaluierung leider noch nicht verfügbar.
+Technische Evaluierung siehe ['Test-Reports zum ADALM2000']({{< relref "/docs/documentation/Testberichte/ADALM2000/_index.md" >}}).
 

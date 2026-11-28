@@ -8,10 +8,14 @@ _build:
 description: >
   Installationsanleitung für: PC mit fl2k-Dongle Signalwandler unter Linux mit COHI-Player
 features:
+  - bom_title
+  - bom_pc
+  - bom_fl2k
+  - bom_common
   - schritt_1
-  - fl2k_linux
-  - schritt_2
   - cohi_player_mini_linux
+  - schritt_2
+  - fl2k_linux
   - schritt_3
   - cohi_player_config
   - finish

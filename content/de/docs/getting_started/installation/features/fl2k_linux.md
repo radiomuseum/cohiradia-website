@@ -6,8 +6,8 @@ _build:
   render: always
 ---
 
-## Installation eines fl2k Treibers
+## fl2k-Dongle anschließen (Linux)
 
-Unter LINUX wird der OSMO fl2k-Dongle normalerweise automatisch korrekt erkannt. **Man muss also das Gerät lediglich an einen USB3.0-Port anstecken.** Ausgiebig getestet wurde dieses Verhalten aber bisher nur unter Debian 12 und 13.
+Die für den Dongle benötigte Software (osmo-fl2k und eine udev-Regel, damit der Dongle ohne Root-Rechte verwendet werden kann) wird bei der Software-Installation mitinstalliert: beim COHIWizard automatisch, sobald ein fl2k-Treiber ausgewählt ist, beim COHI-Player mit der Option *osmo-fl2k-Treiber* im Installer. **Stecken Sie den OSMO fl2k-Dongle danach an einen USB-3.0-Port (blau).**
 
-**ACHTUNG**: Nur Adapter mit dem Fresco Logic FL2000 Chip sind geeignet, bitte die (auch nicht mehr ganz aktuellen) Hinweise auf der [Osmocom-Wiki](https://osmocom.org/projects/osmo-fl2k/wiki) zu beachten, da dieser Chip nicht mehr hergestellt wird, und daher zunehmend Adapter mit anderen Chips verkauft werden. Bitte dies bei der Beschaffung des Adapter also zu beachten, sonst ist das Ergebnis negativ !
+**ACHTUNG**: Nur Adapter mit dem Fresco Logic FL2000 Chip sind geeignet, bitte die (auch nicht mehr ganz aktuellen) Hinweise auf der [Osmocom-Wiki](https://osmocom.org/projects/osmo-fl2k/wiki) zu beachten, da dieser Chip nicht mehr hergestellt wird, und daher zunehmend Adapter mit anderen Chips verkauft werden. Bitte dies bei der Beschaffung des Adapters also zu beachten, sonst ist das Ergebnis negativ!

@@ -9,7 +9,7 @@ description: >
     Auswahl für < 100€ (exklusive PC), max. SNR bei 29 gleich starken Trägern 40dB, Bandbreite begrenzt auf LW, MW
 ---
 
-**Diese Option ist tatsächlich für < 100€ (excl. PC) erwerbbar>:**
+**Diese Option ist tatsächlich für < 100€ (excl. PC) erwerbbar:**
 
 **Vorteile:**
 
@@ -27,8 +27,5 @@ description: >
 **Software-Unterstützung:**
 
 COHIWizard, [COHI-Player](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md) (inkl. Webradio-Streams) und Lösungen anderer Communities wie radio-bastler.de per GNU-Radio Support
-
-
-<!-- ...existing code... -->
 
 Technische Evaluierung siehe ['SNR-Messungen']({{< relref "/docs/documentation/Testberichte/snr_messungen/_index.md" >}}) und ['OSMO-fl2k-Frequenzabdeckung']({{< relref "/docs/documentation/Testberichte/OSMO_fl2k_Frequenzabdeckung/_index.md" >}})

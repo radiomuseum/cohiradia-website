@@ -6,8 +6,15 @@ _build:
   render: always
 ---
 
+## Installing COHIWizard on Windows 10/11 with an existing Python
 
-## Install Software as Python Version for Windows 10/11
+This is an alternative to the installer if you want to use a Python that is already installed.
 
-For installation, please clone the [Repository from Github](https://github.com/hermy-sf/COHIWizard/tree/main) and follow the instructions in the README file under 'Method B'.
-Caution: This software version is only recommended if you have some experience with Github and Python.
+1. Download [`cohi_setup.bat`](https://raw.githubusercontent.com/hermy-sf/COHIWizard/cohiwizard_v2.3/sources/cohi_setup.bat) and start it with a double click.
+2. It looks for an installed Python 3.10 – 3.13 (if none is found, it installs Python 3.10.11 for the current user), fetches the current setup tool `cohi_setup.py` from GitHub and starts it.
+3. The setup tool creates a virtual Python environment and installs the Python packages. This can take a while.
+4. In the window *COHIWizard setup* select the modules and device drivers (recommended: universal drivers) and click *Install / apply changes*. External software for the selected drivers (ffmpeg, osmo-fl2k and Zadig, libm2k) is installed after a confirmation.
+
+**Updates, additional modules or drivers:** start `COHIWizard_setup.bat` in the installation directory, or use the menu *Setup → Install / remove modules and drivers ...* in COHIWizard.
+
+For details see the [user manual v2.3](https://github.com/hermy-sf/COHIWizard/blob/cohiwizard_v2.3/documentation/User_Manual_COHIWizard_v2.3_en.pdf).

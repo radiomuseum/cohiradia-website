@@ -6,10 +6,10 @@ _build:
   render: always
 ---
 
+## Connecting the ADALM2000
 
-## Installation of the Driver for ADALM2000:
+The library libm2k needed by the ADALM2000 is installed automatically by the setup tool as soon as an ADALM2000 driver is selected (Windows: the libm2k DLLs and optionally the USB drivers of Analog Devices). Only if this fails, please install libm2k manually from the [release page on GitHub](https://github.com/analogdevicesinc/libm2k/releases). Then connect the ADALM2000 to the PC via USB.
 
-To operate the ADALM2000 on a PC, libm2k must be installed. [On this page](https://wiki.analog.com/university/tools/m2k/libm2k/libm2k#windows) you will find the corresponding instructions for various operating systems.
+**Important: external low-pass filter.** The ADALM2000 has no good anti-aliasing filters at its DAC output. The resulting alias frequencies lie above the band played back but may cause noise in the radio. Therefore insert a low-pass filter with a cut-off frequency of about 1.7 – 1.8 MHz (end of the medium wave band) between the output of the ADALM2000 and the coupling device; good experience exists with a passive Butterworth filter of 4th order.
 
-Since the ADALM2000 option has so far been verified by only one user other than the COHIRADIA team, there is limited experience regarding installation issues. However, the drivers were generally installed successfully on both Windows 10 and Debian 12/13. Here is an [initial test report](../../../documentation/Testberichte/ADALM2000.html) on performance. 
-**Please also make sure** to insert a passive antialiasing filter between the ADALM2000 and the connected receiver in order to suppress excessive noise, as described in this report.
+Measurements and experience can be found in the [test reports on the ADALM2000](/en/docs/documentation/testberichte/adalm2000/).

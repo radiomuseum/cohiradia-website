@@ -6,10 +6,10 @@ _build:
   list: never
   render: always
 description: >
-    Auswahl für < 300€ (exklusive PC), max. SNR bei 29 gleich starken Trägern 90 dB, Einsatz bis 60MHz (alle AM-Bänder)
+    Auswahl für > 300€ (exklusive PC), max. SNR bei 29 gleich starken Trägern 90 dB, Einsatz bis 60MHz (alle AM-Bänder)
 ---
 
-**alternative Möglichkeiten bei dieser Perfomance:**
+**alternative Möglichkeiten bei dieser Performance:**
 
 wenn noch verfügbar ist auch das deutlich billigere STEMLAB 125-10 geeignet (SNR etwas geringer, aber auch noch sehr gut), Produktion leider eingestellt.
 

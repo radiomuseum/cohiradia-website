@@ -8,6 +8,10 @@ _build:
 description: >
   Installation guide for: PC with STEMLAB signal converter under Linux with COHI-Player
 features:
+  - bom_title
+  - bom_pc
+  - bom_stemlab
+  - bom_common
   - step_1
   - stemlab_SDcard_LINUX
   - step_2

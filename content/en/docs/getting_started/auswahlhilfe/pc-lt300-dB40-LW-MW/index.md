@@ -28,7 +28,4 @@ description: >
 
 COHIWizard, [COHI-Player](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md) (incl. internet radio streams) and solutions from other communities such as radio-bastler.de via GNU Radio support
 
-
-<!-- ...existing code... -->
-
 For technical evaluation see ['SNR Measurements']({{< relref "/docs/documentation/Testberichte/snr_messungen/_index.md" >}}) and ['OSMO fl2k Frequency Coverage']({{< relref "/docs/documentation/Testberichte/OSMO_fl2k_Frequenzabdeckung/_index.md" >}})

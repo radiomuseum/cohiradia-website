@@ -1,17 +1,20 @@
 ---
-title: PC + ADALM2000 + COHIWizard Python
+title: PC + ADALM2000 + Linux + COHIWizard Python
 date: 2026-01-28
 weight: 10
 _build:
   list: never
   render: always
 description: >
-  Installationsanleitung für: PC mit Adalm2000 Signalwandler unter LINUX mit COHIWizard f. Python
+  Installation guide for: PC with ADALM2000 signal converter under Linux with COHIWizard Python
 features:
+  - bom_title
+  - bom_pc
+  - bom_adalm2000
+  - bom_common
   - step_1
-  - adalm2000_windows
-  - step_2
   - cohiwizard_python_linux
+  - step_2
+  - adalm2000_linux
   - finish
 ---
-
