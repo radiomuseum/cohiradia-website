@@ -28,7 +28,14 @@ if still available, the significantly cheaper STEMLAB 125-10 is also suitable (S
 
 **Software support:**
 
-COHIWizard, [COHI-Player](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md) (incl. internet radio streams)
+COHIWizard (from version 2.3 also with internet radio streams and station lists), [COHI-Player](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md) (incl. internet radio streams and station lists)
+
+**Please note:**
+
+* When mixing internet radio streams or audio files into an IQ recording, place the carriers exactly on the 9 kHz raster of the recording, otherwise whistling tones occur.
+* A wired LAN connection is recommended for internet radio streams.
+* The COHI-Player only plays recordings whose file name ends with `_0.wav`.
+* Under Windows the COHI-Player only plays IQ recordings; internet radio streams under Windows are offered by COHIWizard.
 
 **Audio sample for test listening:**
 

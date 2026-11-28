@@ -6,6 +6,8 @@ _build:
   render: always
 ---
 
+<br/>
+
 #### Steuercomputer: Raspberry Pi
 
 | Teil | Spezifikation | Hinweis |
@@ -20,3 +22,4 @@ _build:
 | microSD-Karte | sicherheitshalber 32 GB | für das Image |
 | USB-Stick | für die IQ-Aufzeichnungen, Größe nach Bedarf (z. B. SanDisk) | eine MW-Aufzeichnung belegt etwa 18 GB pro Stunde |
 | LAN-Kabel | | für Webradio-Streams dringend empfohlen |
+{.bom-table}

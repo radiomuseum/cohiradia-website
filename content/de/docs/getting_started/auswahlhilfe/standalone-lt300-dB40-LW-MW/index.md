@@ -25,13 +25,20 @@ aktuell keine
 **Nachteile:**
 
 * nur 8 bit Auflösung, daher SNR sehr begrenzt, aber ausreichend für die meisten LW und MW-Bänder
-* Datenrate durch USB-Port begrenzt; max. nutzbare Frequenz ist je nach Betriebssystem beschränkt, nähere Details siehe ['hier']({{< relref "/docs/documentation/Testberichte/OSMO_fl2k_Frequenzabdeckung/_index.md" >}})
+* Datenrate durch USB-Port begrenzt, nähere Details siehe ['hier']({{< relref "/docs/documentation/Testberichte/OSMO_fl2k_Frequenzabdeckung/_index.md" >}})
+* Raspberry Pi 4: nur COHI-Player und COHI-Stream (weniger als 14 Streams); COHI-Player+Stream und der COHIWizard erfordern einen Raspberry Pi 5.
 * höhere Rechenleistung auf dem Raspberry Pi gefordert als bei FPGA-gestützten Systemen
 * nur USB/VGA-Dongles mit Fresco-Chipset unterstützt, Verfügbarkeit wegen Auslaufen der Herstellung begrenzt, Zukunft ungewiss.
 
 **Software-Unterstützung:**
 
-COHIWizard, [COHI-Player](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md) (inkl. Webradio-Streams) und Lösungen anderer Communities wie radio-bastler.de per GNU-Radio Support
+COHIWizard (nur Raspberry Pi 5; ab Version 2.3 auch mit Webradio-Streams und Senderlisten), [COHI-Player](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md) (inkl. Webradio-Streams und Senderlisten)
+
+**Bitte beachten:**
+
+* Beim Hineinmischen von Webradio-Streams oder Audiodateien in eine IQ-Aufzeichnung die Träger genau auf das 9-kHz-Raster der Aufzeichnung legen, sonst entstehen Pfeiftöne.
+* Für Webradio-Streams wird eine kabelgebundene LAN-Verbindung empfohlen.
+* Der COHI-Player spielt nur Aufzeichnungen, deren Dateiname auf `_0.wav` endet.
 
 **Audio-Beispiel zum Testhören:**
 

@@ -7,6 +7,10 @@ description: >
 
 ---
 
+<div class="alert alert-info" role="alert">
+<strong>Note on the software version:</strong> The following measurements were made with COHIWizard up to version 2.2 and its fl2k driver <code>fl2k_stream</code> (ffmpeg pipeline). From version 2.3 on there is the universal driver <code>fl2k_universal</code>, which does the conversion with a polyphase filter in a C++ library. This removes many of the limitations described here; very high-frequency SW bands (e.g. 22 m) still do not work well, however. New measurements with the universal driver will follow.
+</div>
+
 ## General:
 
 The OSMO-fl2k USB-VGA converter enjoys a certain popularity as a playback signal converter due to its low price, but naturally has limitations. These are discussed here.

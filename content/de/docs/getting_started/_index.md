@@ -27,12 +27,7 @@ Für jedes dieser Elemente gibt es mehrere mögliche Realisierungsmöglichkeiten
 
 Wenn gewünscht, so ist eine breitbandige Aufzeichnung von AM-Signalen direkt von einer Antenne relativ einfach mit etlichen kommerziellen SDRs möglich. Die Wiedergabe erfordert allerdings SDRs mit Transmit-Ausgang oder geeignete schnelle Digital-Analogwandler mit entsprechender Firmware-Unterstützung. 
 
-### Interessante alternative Software-Projekte:
+### Interessante alternative Software- und Hardware-Projekte
 
-Für das Abspielen von COHIRADIA-Aufzeichnungen kann auch andere als die offiziell in COHIRADIA unterstützte Software ([COHIWizard](/de/docs/documentation/software/#cohiwizard), [COHI-Player](/de/docs/documentation/software/#cohi-player)) verwendet werden. Für alle, die unter LINUX arbeiten, kommen z.B. die sehr interessanten Codes des GITHUB-Repositories [radiolab81](https://github.com/radiolab81) in Frage. Insbesondere der [COHIRADIA-Streamer](https://github.com/radiolab81/COHIRADIAStreamer) und [AMWavSynth](https://github.com/radiolab81/AMWaveSynth) sind hier erwähnenswert. Die User sollten allerdings etwas IT-affin sein, um diese Tools effektiv einsetzen zu können. Inzwischen wurden auch neue Device-Treiber basierend auf einzelnen Codes dieses Repositories in experimentelle Versionen des COHIWizard eingebaut.
-
-### Interessante alternative Hardware-Lösungen
-
-[radiolab81](https://github.com/radiolab81) bietet auch einige gute Ideen für alternative Hardware, die z.T. sehr kostengünstig ist, allerdings auch etwas Bastelgeschick erfordert. Zu erwähnen sind insbesondere [parlioSDR](https://github.com/radiolab81/parlioSDR) und [smisdr](https://github.com/radiolab81/smisdr). Bisher wurden diese Ansätze noch nicht vom COHIRADIA-Team getestet, aber wir planen, dies in naher Zukunft zu tun.
-
+Neben der offiziellen COHIRADIA-Software ([COHIWizard](/de/docs/documentation/software/#cohiwizard), [COHI-Player](/de/docs/documentation/software/#cohi-player)) gibt es Projekte aus der Community, vor allem von [radiolab81](https://github.com/radiolab81), mit dem COHIRADIA eng zusammenarbeitet. Einige davon sind inzwischen direkt in den COHI-Player eingeflossen, etwa die Ausgabe auf die kostengünstigen Signalwandler smiSDR und parlioSDR, die Fernsteuerung der Senderfeldstärke und die Kopplung an einen Ausbreitungssimulator. Eine Übersicht finden Sie unter [Community-Projekte](/de/docs/documentation/projekte/).
 

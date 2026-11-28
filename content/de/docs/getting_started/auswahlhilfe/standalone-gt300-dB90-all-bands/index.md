@@ -23,16 +23,23 @@ wenn noch verfügbar ist auch das deutlich billigere STEMLAB 125-10 geeignet (SN
 * exzellente SNR-Werte
 * bis 60 MHz einsetzbar, also LW, MW und alle KW-Bänder
 * Signalaufzeichnung ist mit hoher Qualität möglich
-* STEMLAB auch für anndere Zwecke im Laborbetrieb einsetzbar (einfache Applikationen für Oszilloskop/Signalgenerator/Logikanalysator etc.)
+* STEMLAB auch für andere Zwecke im Laborbetrieb einsetzbar (einfache Applikationen für Oszilloskop/Signalgenerator/Logikanalysator etc.)
 
 
 **Nachteile:**
 
 * Kosten > 600 Euro
+* der COHIWizard erfordert einen Raspberry Pi 5
 
 **Software-Unterstützung:**
 
-COHIWizard, [COHI-Player](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md) (inkl. Webradio-Streams)
+COHIWizard (nur Raspberry Pi 5; ab Version 2.3 auch mit Webradio-Streams und Senderlisten), [COHI-Player](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md) (inkl. Webradio-Streams und Senderlisten)
+
+**Bitte beachten:**
+
+* Beim Hineinmischen von Webradio-Streams oder Audiodateien in eine IQ-Aufzeichnung die Träger genau auf das 9-kHz-Raster der Aufzeichnung legen, sonst entstehen Pfeiftöne.
+* Für Webradio-Streams wird eine kabelgebundene LAN-Verbindung empfohlen.
+* Der COHI-Player spielt nur Aufzeichnungen, deren Dateiname auf `_0.wav` endet.
 
 **Audio-Beispiel zum Testhören:**
 

@@ -27,10 +27,7 @@ For each of these elements, there are several possible implementation options, d
 
 If desired, broadband recording of AM signals directly from an antenna is relatively easy with several commercial SDRs. However, playback requires SDRs with a transmit output or suitable fast digital-to-analog converters with corresponding firmware support. 
 
-### Interesting Alternative Software Projects:
+### Interesting Alternative Software and Hardware Projects
 
-Software other than that officially supported by COHIRADIA ([COHIWizard](/en/docs/documentation/software/#cohiwizard), [COHI-Player](/en/docs/documentation/software/#cohi-player)) can also be used to play back COHIRADIA recordings. For those working on Linux, the very interesting code in the GITHUB repository [radiolab81](https://github.com/radiolab81) is a good option. In particular, the [COHIRADIA Streamer](https://github.com/radiolab81/COHIRADIAStreamer) and [AMWavSynth](https://github.com/radiolab81/AMWaveSynth) are worth mentioning here. However, users should have some IT expertise to use these tools effectively. Meanwhile, new device drivers based on individual code snippets from this repository have also been integrated into experimental versions of COHIWizard.
+Besides the official COHIRADIA software ([COHIWizard](/en/docs/documentation/software/#cohiwizard), [COHI-Player](/en/docs/documentation/software/#cohi-player)) there are projects from the community, above all by [radiolab81](https://github.com/radiolab81), with whom COHIRADIA cooperates closely. Some of them have meanwhile gone directly into the COHI-Player, e.g. output to the low-cost signal converters smiSDR and parlioSDR, remote control of the station field strength and coupling to a propagation simulator. An overview can be found under [Community Projects](/en/docs/documentation/projekte/).
 
-### Interesting Alternative Hardware Solutions
-
-[radiolab81](https://github.com/radiolab81) also offers some good ideas for alternative hardware, some of which is very inexpensive but requires a bit of DIY skill. Notable examples include [parlioSDR](https://github.com/radiolab81/parlioSDR) and [smisdr](https://github.com/radiolab81/smisdr).

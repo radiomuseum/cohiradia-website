@@ -28,7 +28,14 @@ wenn noch verfügbar ist auch das deutlich billigere STEMLAB 125-10 geeignet (SN
 
 **Software-Unterstützung:**
 
-COHIWizard, [COHI-Player](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md) (inkl. Webradio-Streams)
+COHIWizard (ab Version 2.3 auch mit Webradio-Streams und Senderlisten), [COHI-Player](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md) (inkl. Webradio-Streams und Senderlisten)
+
+**Bitte beachten:**
+
+* Beim Hineinmischen von Webradio-Streams oder Audiodateien in eine IQ-Aufzeichnung die Träger genau auf das 9-kHz-Raster der Aufzeichnung legen, sonst entstehen Pfeiftöne.
+* Für Webradio-Streams wird eine kabelgebundene LAN-Verbindung empfohlen.
+* Der COHI-Player spielt nur Aufzeichnungen, deren Dateiname auf `_0.wav` endet.
+* Unter Windows gibt der COHI-Player nur IQ-Aufzeichnungen wieder; Webradio-Streams unter Windows bietet der COHIWizard.
 
 **Audio-Beispiel zum Testhören:**
 

@@ -19,8 +19,7 @@ Bislang wurden drei Geräte getestet und dafür Softwaretreiber integriert:
 1. [STEMLAB125-14 von Red Pitaya](https://redpitaya.com/stemlab-125-14-gen2/?srsltid=AfmBOoqpGfok05eVHWlfTpikYPgMxxi98fzhOZlGDNTpoSf0ceoIQGoq): Dies ist das generische 'Arbeitstier', für das der COHIWizard ursprünglich geschrieben wurde. Es ermöglicht Wiedergabe und Recording über eine TCP-Verbindung (LAN-Schnittstelle). Mit 14 Bit Auflösung und 125MSamples/s bietet diese Lösung sehr hohe Daten- und Signalqualität für beliebige AM-Bänder bis max. 60 MHz und ist von allen Produkte bisher am besten getestet. Allerdings ist dieses Gerät mit ca. 500€ vergleichsweise teuer. Es kann aber auch multifunktional als kleine Signalgenerierungs- und Analyseplattform (Signalgenrator, Oszilloskop, simpler Netzweranalysator) bis 60MHz im Labor eingesetzt werden.
 
 1. [OSMO fl2k](https://osmocom.org/projects/osmo-fl2k/wiki): Dabei handelt es sich um einen sehr kostengünstigen (ca 25 - 30 €) USB zu VGA-Adapter, der von verschiedenen Usergruppen als 
-schneller 8-Bit DAC verwendet wird und auch bei einigen Hochfrequenz-Projekten eingesetzt wurde 
-(siehe [fl2k-COHIRADIA-Projekt](https://www.radio-bastler.de/forum/index.php?thread/27410-cohiradia-player-unter-gnu-radio/&pageNo=1)). 
+schneller 8-Bit DAC verwendet wird und auch bei einigen Hochfrequenz-Projekten eingesetzt wurde. 
 Mit seinen nur 8 Bit Auflösung ist dieses billige Gerät natürlich kein vollwertiger Ersatz für das STEMLAB, aber es genügt für viele Wiedergabe-Standardanwendungen durchaus,
 wie [Beispiele](https://youtu.be/4jC2XtWUFI8) zeigen. **ACHTUNG**: Nur Adapter mit dem Fresco Logic FL2000 Chip sind geeignet, bitte die (auch nicht mehr ganz aktuellen) Hinweise auf 
 der [Osmocom-Wiki](https://osmocom.org/projects/osmo-fl2k/wiki) zu beachten, da dieser Chip nicht mehr hergestellt wird, und daher zunehmend Adapter mit anderen Chips verkauft werden. 
@@ -30,7 +29,10 @@ Bitte dies bei der Beschaffung des Adapter also zu beachten, sonst ist das Ergeb
 Allerdings gibt es Einschränkungen: Durch die Verwendung von USB2.0 ist die obere Grenzfrequenz mit etwa 2500 kHz limitiert. 
 Dies genügt für LW und MW, erlaubt die Wiedergabe von KW-Aufzeichnungen aber nur mit einem Trick: Durch Einstellen eines geeigneten Wertes im Feld 'LO-Offset' (z.B. -4000kHz für das 49m-Band) 
 kann das Signal ins Mittelwellenband des Radios heruntergemischt und abgehört werden. Dieser Treiber ist noch nicht sehr ausgiebig getestet und muss daher noch als Beta-Version eingestuft werden. 
-Erste Tests ergaben für MW und LW brauchbare Wiedergabe mit besserer Dynamik als das fl2k. Allerdings treten bei bestimmten Aufnahmen leichte Störgeräusche auf, die möglicherweise durch 
-schlechtere Filterung/Interpolation als beim STEMLAB entstehen.
+Erste Tests ergaben für MW und LW brauchbare Wiedergabe mit besserer Dynamik als das fl2k. Da der ADALM2000 am DAC-Ausgang keine guten Anti-Aliasing-Filter besitzt, können Spiegelfrequenzen im Radio Störgeräusche verursachen; ein externer Tiefpass mit einer Grenzfrequenz von etwa 1,7 – 1,8 MHz wird daher dringend empfohlen (siehe [Test-Reports zum ADALM2000](/de/docs/documentation/testberichte/adalm2000/)).
 
-Sowohl (2) als auch (3) erfordern deutlich mehr Rechenleistung auf dem PC, da sie nicht wie das STEMLAB über ein FPGA für die nötige Umcodierung der komplexen Basisbanddaten verfügen. Der ADALM2000 und das fl2k stellen daher keine gleichwertigen Alternativen zum STEMLAB dar, dessen Leistung nach wie vor unübertroffen bleibt. 
+Bei (2) und (3) erfolgt die Umrechnung der komplexen Basisbanddaten in das Zielband auf dem Steuercomputer, da sie nicht wie das STEMLAB über ein FPGA verfügen. Die C++-Bibliotheken der Universal-Treiber im COHIWizard ab Version 2.3 halten die nötige Rechenleistung gering, an die Signalqualität des STEMLAB reichen der ADALM2000 und das fl2k aber nicht heran.
+
+## Community-Hardware
+
+Darüber hinaus unterstützt der [COHI-Player](/de/docs/documentation/software/#cohi-player) die kostengünstigen Signalwandler [smiSDR](https://github.com/radiolab81/smisdr) (Raspberry Pi 4 mit DAC) und [parlioSDR](https://github.com/radiolab81/parlioSDR) (ESP32-P4 mit DAC) von radiolab81 mit DAC-Breiten von 8 bis 14 bit. Beide befinden sich noch in Entwicklung, erfordern Bastelgeschick und wurden vom COHIRADIA-Team selbst noch nicht getestet. Details siehe [Community-Projekte](/de/docs/documentation/projekte/).

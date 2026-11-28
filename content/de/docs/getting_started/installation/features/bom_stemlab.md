@@ -6,6 +6,8 @@ _build:
   render: always
 ---
 
+<br/>
+
 #### Signalwandler: STEMLAB
 
 | Teil | Spezifikation | Hinweis |
@@ -14,3 +16,4 @@ _build:
 | Netzteil | wird mitgeliefert | alternativ jedes 5-V-Netzteil mit Micro-USB-Stecker und mindestens 10 W |
 | microSD-Karte | mindestens 8 GB | für die COHIRADIA-Firmware; die mitgelieferte Karte kann als Original aufbewahrt werden |
 | LAN-Kabel | | Verbindung zum Netzwerk bzw. Steuercomputer |
+{.bom-table}

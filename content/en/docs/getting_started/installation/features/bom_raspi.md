@@ -6,6 +6,8 @@ _build:
   render: always
 ---
 
+<br/>
+
 #### Control computer: Raspberry Pi
 
 | Part | Specification | Note |
@@ -20,3 +22,4 @@ _build:
 | microSD card | 32 GB to be on the safe side | for the image |
 | USB stick | for the IQ recordings, size as needed (e.g. SanDisk) | an MW recording takes about 18 GB per hour |
 | LAN cable | | strongly recommended for internet radio streams |
+{.bom-table}

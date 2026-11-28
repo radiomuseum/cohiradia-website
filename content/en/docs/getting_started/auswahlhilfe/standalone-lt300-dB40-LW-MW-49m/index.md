@@ -25,13 +25,20 @@ currently none
 **Disadvantages:**
 
 * only 8 bit resolution, therefore SNR limited, but sufficient for most LW and MW bands as well as SW 49m
-* data rate limited by USB port; max. usable frequency is limited depending on operating system, for details see ['here']({{< relref "/docs/documentation/Testberichte/OSMO_fl2k_Frequenzabdeckung/_index.md" >}})
+* data rate limited by USB port, for details see ['here']({{< relref "/docs/documentation/Testberichte/OSMO_fl2k_Frequenzabdeckung/_index.md" >}})
+* Raspberry Pi 4: COHI-Player and COHI-Stream only (fewer than 14 streams); COHI-Player+Stream and COHIWizard require a Raspberry Pi 5.
 * higher computing power required on the Raspberry Pi than with FPGA-based systems
 * only USB/VGA dongles with Fresco chipset supported, availability limited due to end of production, future uncertain.
 
 **Software support:**
 
-COHIWizard, [COHI-Player](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md) (incl. internet radio streams) and solutions from other communities such as radio-bastler.de via GNU Radio support
+COHIWizard (Raspberry Pi 5 only; from version 2.3 also with internet radio streams and station lists), [COHI-Player](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md) (incl. internet radio streams and station lists)
+
+**Please note:**
+
+* When mixing internet radio streams or audio files into an IQ recording, place the carriers exactly on the 9 kHz raster of the recording, otherwise whistling tones occur.
+* A wired LAN connection is recommended for internet radio streams.
+* The COHI-Player only plays recordings whose file name ends with `_0.wav`.
 
 **Audio sample for test listening:**
 
