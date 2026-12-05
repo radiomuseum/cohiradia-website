@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein bom_common"
 ---
 
 <br/>
@@ -12,6 +13,6 @@ _build:
 
 | Part | Specification | Note |
 |---|---|---|
-| Coupling device | with insulating transformer, see [coupling device](/en/docs/getting_started/koppelgeraet/) | mandatory, connect the radio by cable only |
+| Coupling device | with insulating transformer or per inductive loop, see [coupling device](/en/docs/getting_started/koppelgeraet/) | mandatory, never connect the radio galvanically by cable only |
 | RF cable | coaxial cable with matching connectors (BNC/SMA) | from the signal converter to the coupling device |
 {.bom-table}

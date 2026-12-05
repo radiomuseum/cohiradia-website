@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein cohi_player_config_windows"
 ---
 
 ## Configuring the COHI-Player

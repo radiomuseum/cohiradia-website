@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein schritt_2"
 ---
 
 ## Schritt 2:

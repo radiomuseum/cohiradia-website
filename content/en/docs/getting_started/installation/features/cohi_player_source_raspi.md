@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein cohi_player_source_raspi"
 ---
 
 ### Alternative: installation or update with the installer

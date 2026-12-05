@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein cohiwizard_python_raspi"
 ---
 
 ## Installing COHIWizard on the Raspberry Pi 5

@@ -23,5 +23,5 @@ If desired, broadband recording of AM signals directly from an antenna is relati
 
 ### Interesting Alternative Software and Hardware Projects
 
-Besides the official COHIRADIA software ([COHIWizard](/en/docs/documentation/software/#cohiwizard), [COHI-Player](/en/docs/documentation/software/#cohi-player)) there are projects from the community, above all by [radiolab81](https://github.com/radiolab81), with whom COHIRADIA cooperates closely. Some of them have meanwhile gone directly into the COHI-Player, e.g. output to the low-cost signal converters smiSDR and parlioSDR, remote control of the station field strength and coupling to a propagation simulator. An overview can be found under [Community Projects](/en/docs/documentation/projekte/).
+Besides the official COHIRADIA software ([COHIWizard](/en/docs/documentation/software/#cohiwizard), [COHI-Player](/en/docs/documentation/software/#cohi-player)) there are projects from the community, above all by [radiolab81](https://github.com/radiolab81), with whom COHIRADIA cooperates closely. Some of them have meanwhile gone directly into the COHI-Player and COHIWizard, e.g. output to the low-cost signal converters smiSDR and parlioSDR, remote control of the station field strength and coupling to a propagation simulator. An overview can be found under [Community Projects](/en/docs/documentation/projekte/).
 

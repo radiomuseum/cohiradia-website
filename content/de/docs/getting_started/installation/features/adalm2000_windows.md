@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein adalm2000_windows"
 ---
 
 ## ADALM2000 anschließen

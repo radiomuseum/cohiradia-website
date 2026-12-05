@@ -20,7 +20,7 @@ In addition to COHIRADIA, the following archives are known to also contain inter
 
 ## Cooperation with radiolab81
 
-Since November 2026 COHIRADIA has been working closely with [radiolab81](https://github.com/radiolab81). Results of this cooperation have gone directly into the [COHI-Player](/en/docs/documentation/software/#cohi-player) (versions according to the README of the COHI-Player):
+Since November 2026 COHIRADIA has been working with [radiolab81](https://github.com/radiolab81). Results of this cooperation have gone directly into the [COHI-Player](/en/docs/documentation/software/#cohi-player) (versions according to the README of the COHI-Player):
 
 * **1.1.0 / 1.2.0:** output to smiSDR and parlioSDR with DAC widths of 8 to 14 bit
 * **1.1.1 / 1.2.0:** remote control of the field strength of every station and thunderstorm simulation (sferics) via the protocol of AMWaveSynth, coupling to the AMWaveSynthPropagationSimulator
@@ -29,6 +29,8 @@ Since November 2026 COHIRADIA has been working closely with [radiolab81](https:/
 * **1.2.5:** the installer of the COHI-Player can optionally also install the AMWaveSynthPropagationSimulator.
 
 AMWaveSynth itself is not part of the COHI-Player: its control protocol was adopted. The AMWaveSynthPropagationSimulator is a separate program that can run on the same or another computer and sends its values to the COHI-Player via the network.
+
+Code by radiolab81 has also gone into [COHIWizard](/en/docs/documentation/software/#cohiwizard): since November 2026, version 2.3 contains drivers for smiSDR and parlioSDR (`smisdr_iq`, `smisdr_raw` and the universal drivers `smisdr_iq_universal` and `smisdr_raw_universal`), with which internet radio streams and audio files can also be mixed in. The setup tool currently offers these drivers under Linux only.
 
 ## Software projects by radiolab81
 
@@ -40,7 +42,7 @@ The following programs are aimed at users who work on Linux and have some IT exp
 
 ## Hardware projects by radiolab81
 
-Both projects are low-cost alternatives to the fl2k dongle, whose chip is no longer manufactured. They are supported by the COHI-Player, but are still under active development and require DIY skills. They have not yet been tested by the COHIRADIA team itself; this is planned.
+Both projects are low-cost alternatives to the fl2k dongle, whose chip is no longer manufactured. They are supported by the COHI-Player and by COHIWizard (currently under Linux only), but are still under active development and require DIY skills. They have not yet been tested by the COHIRADIA team itself; this is planned.
 
 * **[smiSDR](https://github.com/radiolab81/smisdr):** turns a Raspberry Pi 4 into a signal converter via its Secondary Memory Interface (SMI), receiving its data via Ethernet. DACs with 8 to 14 bit and sampling rates up to 25 MS/s are supported, optionally with FPGA extensions (e.g. digital upconverter).
 * **[parlioSDR](https://github.com/radiolab81/parlioSDR):** the same principle with an ESP32-P4 microcontroller (parallel IO interface PARLIO), data also via Ethernet; sampling rates of 5 to 12.5 MS/s are currently provided.

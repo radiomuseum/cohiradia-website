@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein fl2k_linux"
 ---
 
 ## fl2k-Dongle anschließen (Linux)

@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein cohiwizard_python_linux"
 ---
 
 ## COHIWizard unter Linux installieren

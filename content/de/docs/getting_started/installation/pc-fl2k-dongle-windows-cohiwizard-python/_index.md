@@ -16,5 +16,6 @@ features:
   - fl2k_windows
   - schritt_2
   - cohiwizard_python_windows
+  - fl2k_zadig_windows
   - finish
 ---

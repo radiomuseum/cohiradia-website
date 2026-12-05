@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein Preface_Raspi_Wizard"
 ---
 
 ### Prepare the SD card with the OS for the Raspberry Pi:

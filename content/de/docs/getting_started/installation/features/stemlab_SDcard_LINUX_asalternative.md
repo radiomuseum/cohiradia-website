@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein stemlab_SDcard_LINUX_asalternative"
 ---
 
 #### Wenn Sie LINUX verwenden:

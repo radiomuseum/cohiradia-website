@@ -11,11 +11,11 @@ COHIRadia hat sich von der Grundidee her der Konservierung historischer Breitban
 Nun wäre es aber wünschenswert, gerade auf z.B. Radiogeräten der 20 - 50er Jahre Signale wiedergeben zu können, die zumindest von den Inhalten her zu diesen Geräten 'passen'. Die Rubrik **COHI Jukebox** versucht sich diesem Thema zu nähern, indem sie synthetische AM-Bänder im Bereich der Lang- und Mittelwelle zur Verfügung stellt, die auf einer Vielzahl von üblichen Trägerfrequenzen Inhalte und Musik der damaligen Zeit aufmoduliert haben. Um dies zu ermöglichen wurde von Claus Peter Gallenmiller und Hermann Scharfetter ein gemeinsames Pilotprojekt gestartet, in dem zunächst eine Software zur Generierung solcher AM-Bandsignale entwickelt und erste Probedaten generiert wurden. 
 
 ## Echoes of Bygone Radio Broadcasts
-Eröffnet wird der Reigen der Recordings nun durch eine Aufnahme **Echoes of Bygone Radio Broadcasts: from 20's to 50's, Vol.1**, die sehr eindrucksvoll vermittelt, wie Radio damals tatsächlich geklungen haben könnte.
+Eröffnet wird der Reigen der Recordings durch eine Aufnahme **Echoes of Bygone Radio Broadcasts: from 20's to 50's, Vol.1**, die sehr eindrucksvoll vermittelt, wie Radio damals tatsächlich geklungen haben könnte.
 
 Auf den unterschiedlichen 'Sendern' findet sich einerseits ein reichhaltiges Musikprogramm aus der Schellack Sammlung von Claus Peter Gallenmiller und andererseits eine Auswahl von Ausschnitten aus Archivaufnahmen historischer Radiosendungen.
 
-Das zweite File namens **Europa 1** ist strenggenommen noch nicht fertig aber der Beginn einer Sammlung von tatsächlich ausgestrahlten Rundfunksendungen auf zum damaligen Zeitpunkt zugeordneten Frequenzen der jeweiligen Rundfunkanstalten. Die Sendungen datieren aus 1960 bis 1983 und stammen z.T. aus privaten Bandaufzeichnungen, z.T. aber auch aus öffentlichen Archiven wie archive.org. Besonderer Dank geht an A. Knedlik, der etliche Files aus seinem fantastischen Archiv (siehe digiandi.de) bereitgestellt hat. Eine laufende Erweiterung um weitere wichtige europäische Stationen ist in Arbeit.
+Das zweite File namens **Europa 1** ist strenggenommen noch nicht fertig aber der Beginn einer Sammlung von tatsächlich ausgestrahlten Rundfunksendungen auf zum damaligen Zeitpunkt zugeordneten Frequenzen der jeweiligen Rundfunkanstalten. Die Sendungen datieren aus 1960 bis 1983 und stammen z.T. aus privaten Bandaufzeichnungen, z.T. aber auch aus öffentlichen Archiven wie [archive.org](https://archive.org/). Besonderer Dank geht an A. Knedlik, der etliche Files aus seinem fantastischen Archiv (siehe digiandi.de) bereitgestellt hat. Eine laufende Erweiterung um weitere wichtige europäische Stationen ist in Arbeit.
 
 Die Aufnahmen haben dasselbe wav-IQ-Format wie alle bisherigen COHIRADIA Aufzeichnungen und kann mit denselben Softwareprodukten wiedergegeben werden, die auf den Hard/Softwareseiten von COHIRADIA beschrieben sind.
 
@@ -77,7 +77,7 @@ Aktuell werden folgende Listen von COHIRADIA bereitgestellt. Der COHIWizard biet
 
 * **[Webradios und Archiv Saar](https://cohiradia.radiomuseum.org/download/data/juke/m3u/sample_list_webradios_plus_archive_URLS_Saar.m3u)**
 
-  Vier Webradios (Radio Caroline Flashback, UK 1940s Radio Station, ORF Radio Wien, MDR Kultur) und ein Sender mit Archivbeiträgen „50 Jahre Saarländischer Rundfunk“ von archive.org (u. a. Hanns Dieter Hüsch, Funkhaus Berlin, Albert Einstein).
+  Vier Webradios (Radio Caroline Flashback, UK 1940s Radio Station, ORF Radio Wien, MDR Kultur) und ein Sender mit Archivbeiträgen „50 Jahre Saarländischer Rundfunk“ von archive.org (u. a. Hanns Dieter Hüsch, Funkhaus Berlin, Albert Einstein, ...).
 
   *Verwendung:* Band 1125 kHz ± 625 kHz, passt daher auch zum Zumischen in Mittelwellen-Aufzeichnungen.
 

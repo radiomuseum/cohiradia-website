@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein Postfix_Raspi"
 ---
 
 3. Write the image to the SD card using suitable software. For Windows, [Win32Diskimager](https://win32diskimager.org/) or [Balena Etcher](https://etcher.balena.io/#download-etcher) are suitable.<br/>

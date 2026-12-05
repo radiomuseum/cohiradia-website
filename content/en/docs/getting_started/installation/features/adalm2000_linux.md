@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein adalm2000_linux"
 ---
 
 ## Connecting the ADALM2000

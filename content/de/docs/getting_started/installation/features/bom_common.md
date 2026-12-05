@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein bom_common"
 ---
 
 <br/>
@@ -12,6 +13,6 @@ _build:
 
 | Teil | Spezifikation | Hinweis |
 |---|---|---|
-| Koppelgerät | mit Trenntransformator, siehe [Koppelgerät](/de/docs/getting_started/koppelgeraet/) | unbedingt erforderlich, das Radio nur über Kabel anschließen |
+| Koppelgerät | mit Trenntransformator oder per induktiver Ankopplung, siehe [Koppelgerät](/de/docs/getting_started/koppelgeraet/) | unbedingt erforderlich, das Radio nie galvanisch über Kabel anschließen |
 | HF-Kabel | Koaxialkabel mit passenden Steckern (BNC/SMA) | vom Signalwandler zum Koppelgerät |
 {.bom-table}

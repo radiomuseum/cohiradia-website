@@ -15,7 +15,7 @@ The series of recordings is opened by a recording **Echoes of Bygone Radio Broad
 
 On the various 'stations' you will find, on the one hand, a rich music program from Claus Peter Gallenmiller's shellac collection and, on the other hand, a selection of excerpts from archive recordings of historical radio broadcasts.
 
-The second file , titled **Europa 1**, is not yet complete, but it marks the beginning of a collection of radio broadcasts that were actually aired on the frequencies assigned to the respective broadcasters at the time. The broadcasts date from 1960 to 1983 and come partly from private tape recordings and partly from public archives such as archive.org. Special thanks go to A. Knedlik, who has provided numerous files from his fantastic archive (see digiandi.de). We are currently working on expanding the collection to include additional important European stations.
+The second file , titled **Europa 1**, is not yet complete, but it marks the beginning of a collection of radio broadcasts that were actually aired on the frequencies assigned to the respective broadcasters at the time. The broadcasts date from 1960 to 1983 and come partly from private tape recordings and partly from public archives such as [archive.org](https://archive.org/). Special thanks go to A. Knedlik, who has provided numerous files from his fantastic archive (see digiandi.de). We are currently working on expanding the collection to include additional important European stations.
 
 The recordings have the same wav-IQ format as all previous COHIRADIA recordings and can be played back with the same software products described on the Hard/Software pages of COHIRADIA.
 
@@ -77,7 +77,7 @@ The following lists are currently provided by COHIRADIA. COHIWizard offers exact
 
 * **[Web radios and Saar archive](https://cohiradia.radiomuseum.org/download/data/juke/m3u/sample_list_webradios_plus_archive_URLS_Saar.m3u)**
 
-  Four web radios (Radio Caroline Flashback, UK 1940s Radio Station, ORF Radio Wien, MDR Kultur) and one station with archive items "50 Jahre Saarländischer Rundfunk" from archive.org (e.g. Hanns Dieter Hüsch, Funkhaus Berlin, Albert Einstein).
+  Four web radios (Radio Caroline Flashback, UK 1940s Radio Station, ORF Radio Wien, MDR Kultur) and one station with archive items "50 Jahre Saarländischer Rundfunk" from archive.org (e.g. Hanns Dieter Hüsch, Funkhaus Berlin, Albert Einstein, ...).
 
   *Use:* band 1125 kHz ± 625 kHz, therefore also suitable for mixing into medium wave recordings.
 

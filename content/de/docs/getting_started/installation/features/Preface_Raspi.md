@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein Preface_Raspi"
 ---
 
 ## Bereiten Sie die SD-Karte mit dem Betriebssystem und dem COHI-Player für den Raspberry Pi vor:

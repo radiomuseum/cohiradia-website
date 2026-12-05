@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein cohi_player_mini_linux"
 ---
 
 ## COHI-Player unter Linux installieren (Installer)

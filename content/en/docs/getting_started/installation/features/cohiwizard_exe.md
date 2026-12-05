@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein cohiwizard_exe"
 ---
 
 ## Installing COHIWizard on Windows 10/11 (installer)
