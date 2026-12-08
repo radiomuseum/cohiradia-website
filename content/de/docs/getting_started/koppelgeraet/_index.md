@@ -45,10 +45,11 @@ In Abb. 1 ist ein von C.P. Gallenmiller eingesetzter Balun zu sehen, bei dem bei
 
 ## Induktive Kopplung 
 
-Dafür wird eine Sendespule benötigt, die so orientiert wird, dass ihre Achse für optimale Kopplung möglichst auf der Achse der Empfangsspule des Empfängers zu liegen kommt. Diese Spule wird am besten in Form einer nicht zu kleinflächigen Schleife mit typischerweise einer bis wenigen Windungen ausgeführt. Diese Spule muss mit einem geeigneten Treiberverstärker angesteuert werden. 
+Dafür wird eine Sendespule benötigt, die so orientiert wird, dass ihre Achse für optimale Kopplung möglichst auf der Achse der Empfangsspule des Empfängers zu liegen kommt. Diese Spule wird am besten in Form einer nicht zu kleinflächigen Schleife mit typischerweise einer bis wenigen Windungen ausgeführt.
+Es ist möglich, eine Spule direkt vom Ausgang eines fl2k-OSMO Dongles oder eines STEMLAB125-14 anzusteuern. Es ist aber empfehlenswert, einen Widerstand von 30 - 50 \(\Omega\) in Serie zu schalten, um das Gerät nicht zu überlasten. Diese Möglichkeit wurde mit Spulen mit 10cm Durchmesser und 6 - 8 Windungen getestet. Die Entfernung zwischen Spule und Empfänger muss aber in dieser passiven Variante sehr klein gehalten werden, meist unter 10cm. Um größere Distanzen von z.B. 1 - 2 m zu überbrücken, muss die Spule mit einem geeigneten Treiberverstärker angesteuert werden. 
 
 
-Abb. 2 zeigt eine von H. Scharfetter implementierte Anordnung mit einer zusammenfaltbaren rautenförmigen Schleife aus Messingstäben, die speziell für mobilen Einsatz gebaut wurde. 
+Abb. 2 zeigt eine von H. Scharfetter implementierte aktive Anordnung mit einer zusammenfaltbaren rautenförmigen Schleife aus Messingstäben, die speziell für mobilen Einsatz gebaut wurde. 
 
 {{% imgproc rahmenantenne_tx Fit "600x600 webp" %}}
 *Abbildung 2:* Zusammenfaltbare Rahmenantenne mit einer Windung. Der Empfänger ist ein Transistorradio mit Ferritantenne. Die Versorgung erfolgt hier über eine 9V-Batterie.

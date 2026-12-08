@@ -28,7 +28,7 @@ aktuell keine
 * Datenrate durch USB-Port begrenzt, nähere Details siehe ['hier']({{< relref "/docs/documentation/Testberichte/OSMO_fl2k_Frequenzabdeckung/_index.md" >}})
 * Raspberry Pi 4: nur COHI-Player und COHI-Stream (weniger als 14 Streams); COHI-Player+Stream und der COHIWizard erfordern einen Raspberry Pi 5.
 * höhere Rechenleistung auf dem Raspberry Pi gefordert als bei FPGA-gestützten Systemen
-* nur USB/VGA-Dongles mit Fresco-Chipset unterstützt, Verfügbarkeit wegen Auslaufen der Herstellung begrenzt, Zukunft ungewiss.
+* nur USB/VGA-Dongles mit Fresco-Chipset unterstützt, Verfügbarkeit wegen Auslaufens der Herstellung begrenzt, Zukunft ungewiss.
 
 **Software-Unterstützung:**
 

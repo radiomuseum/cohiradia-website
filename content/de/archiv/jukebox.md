@@ -99,10 +99,8 @@ Eigene Listen nehmen wir gerne auf. **Kontakt:** siehe [Über COHIRADIA](/de/abo
 
 ### Hinweise zum Urheberrecht
 
-Die Senderlisten enthalten nur **Verweise** (Adressen) auf Audioquellen, keine Audiodaten. COHIRADIA stellt die verlinkten Inhalte nicht bereit und hat keine Rechte daran. Die folgenden Hinweise sind keine Rechtsberatung.
+Die Senderlisten enthalten nur **Verweise** (Adressen) auf Audioquellen, keine Audiodaten. COHIRADIA stellt die verlinkten Inhalte nicht bereit und hat keine Rechte daran. 
 
-* Webradio-Programme und Archivaufnahmen sind in aller Regel urheberrechtlich geschützt. Dass ein Inhalt frei im Internet zugänglich ist, bedeutet nicht, dass er beliebig genutzt werden darf.
-* Beim Abspielen einer Senderliste wird nichts dauerhaft gespeichert; man hört die Quelle wie im Browser, nur über das alte Radio. Wer dagegen mit dem Synthesizer eine **IQ-Datei** aus geschützten Titeln erzeugt, erstellt eine Kopie. Eine solche Datei darf nicht ohne Erlaubnis weitergegeben oder veröffentlicht werden.
-* Eine **öffentliche Wiedergabe** (Museum, Ausstellung, Vorführung, Vereinsabend) ist in vielen Ländern lizenzpflichtig, auch bei Streams (z. B. über GEMA, AKM oder SUISA). Bitte klären Sie das vor solchen Einsätzen.
-* **archive.org:** Die Rechte sind bei jedem Eintrag angegeben (Lizenzfeld oder Beschreibung) und sehr unterschiedlich. Beispiel: Von den beiden Mitschnitten der Abschiedssendungen von Radio Netherlands am 29.06.2012 steht der eine unter der Lizenz [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) (nicht kommerziell), der andere trägt den Vermerk „© Radio Netherlands Worldwide (now RNW Media)“. Manche Einträge, etwa die Beiträge „50 Jahre Saarländischer Rundfunk“, enthalten gar keine Lizenzangabe.
+* Webradio-Programme und Archivaufnahmen sind in aller Regel urheberrechtlich geschützt. Dass ein Inhalt frei im Internet zugänglich ist, bedeutet nicht, dass er beliebig genutzt werden darf. Die Verantwortung für die Einhaltung der Vorschriften des Urheberrechts obliegt in jedem Fall dem Anwender.
+* Beim Abspielen einer Senderliste wird nichts dauerhaft gespeichert; man hört die Quelle wie im Browser, nur über das alte Radio. 
 * Die Senderlisten auf dieser Seite wurden nach bestem Wissen zusammengestellt. Wenn Sie Rechteinhaber sind und einen Verweis entfernt haben möchten, schreiben Sie uns bitte (siehe [Kontakt](/de/about/#kontakt)).

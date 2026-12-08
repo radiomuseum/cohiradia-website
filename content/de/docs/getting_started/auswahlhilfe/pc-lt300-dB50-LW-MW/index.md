@@ -9,8 +9,6 @@ description: >
     Auswahl für < 300€ (exklusive PC), max. SNR bei 29 gleich starken Trägern ca 50dB, Einsatz für LW, MW und KW 49m bei günstigen Samplingraten
 ---
 
-Hinweis: Diese Variante wurde bisher noch am wenigsten getestet, daher noch wenig Erfahrung.
-
 **alternative Möglichkeiten bei dieser Performance:**
 
 aktuell keine

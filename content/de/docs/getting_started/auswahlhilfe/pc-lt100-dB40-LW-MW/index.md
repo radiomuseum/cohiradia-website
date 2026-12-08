@@ -24,7 +24,7 @@ aktuell keine
 * nur 8 bit Auflösung, daher SNR begrenzt, aber ausreichend für die meisten LW und MW-Bänder
 * Datenrate durch USB-Port begrenzt. Mit dem Universal-Treiber des COHIWizard ab Version 2.3 sind auf aktuellen PCs auch nicht zu hochfrequente KW-Bänder möglich; die Einschränkungen im ['Testbericht']({{< relref "/docs/documentation/Testberichte/OSMO_fl2k_Frequenzabdeckung/_index.md" >}}) beziehen sich auf den älteren Treiber `fl2k_stream`.
 * höhere Rechenleistung auf dem PC gefordert als bei FPGA-gestützten Systemen
-* nur USB/VGA-Dongles mit Fresco-Chipset unterstützt, Verfügbarkeit wegen Auslaufen der Herstellung begrenzt, Zukunft ungewiss.
+* nur USB/VGA-Dongles mit Fresco-Chipset unterstützt, Verfügbarkeit wegen Auslaufens der Herstellung begrenzt, Zukunft ungewiss.
 
 **Software-Unterstützung:**
 

@@ -20,13 +20,15 @@ Neben COHIRADIA sind noch folgende Archive bekannt, die ebenfalls interessantes 
 
 ## Zusammenarbeit mit radiolab81
 
-Seit November 2026 arbeitet COHIRADIA mit [radiolab81](https://github.com/radiolab81) zusammen. Ergebnisse dieser Zusammenarbeit sind direkt in den [COHI-Player](/de/docs/documentation/software/#cohi-player) eingeflossen (Versionsangaben laut README des COHI-Players):
+Seit November 2026 arbeitet COHIRADIA sehr erfolgreich mit [radiolab81](https://github.com/radiolab81) zusammen. Ergebnisse dieser Zusammenarbeit sind direkt in den [COHI-Player](/de/docs/documentation/software/#cohi-player) eingeflossen, der dadurch um folgende Funktionalitäten erweitert wurde:
 
-* **1.1.0 / 1.2.0:** Ausgabe auf smiSDR und parlioSDR mit DAC-Breiten von 8 bis 14 bit
-* **1.1.1 / 1.2.0:** Fernsteuerung der Feldstärke jedes Senders und Gewittersimulation (Sferics) über das Protokoll des AMWaveSynth, Kopplung an den AMWaveSynthPropagationSimulator
-* **1.2.1 / 1.2.4:** Echtzeit-Taktung der Ausgabe für ruckelfreie Wiedergabe mit smiSDR und parlioSDR
-* **1.2.3:** I/Q-Basisband-Streaming für smiSDR mit FPGA-Digital-Upconverter
-* **1.2.5:** Der Installer des COHI-Players kann den AMWaveSynthPropagationSimulator auf Wunsch mitinstallieren.
+* Unterstützung der Ausgabe auf der DAC-HW smiSDR und parlioSDR in allen Varianten
+
+* Schnittstelle zum Ausbreitungs- und Gewittersimulatior AMWaveSynthPropagationSimulator
+
+* Unterstützung von AM Stereo nach dem Verfahren Motorola C-QUAM in der speziellen Feature-Linie am-stereo-cquam
+
+Eine detaillierte Auflistung der Features und deren Beschreibung sind in der [README.md-Datei](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md) im Github-Verzeichnis zu finden.
 
 Der AMWaveSynth selbst ist dabei nicht Teil des COHI-Players: Übernommen wurde sein Steuerprotokoll. Der AMWaveSynthPropagationSimulator ist ein eigenständiges Programm, das auf demselben oder einem anderen Rechner laufen kann und seine Werte über das Netzwerk an den COHI-Player schickt.
 

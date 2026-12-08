@@ -133,18 +133,6 @@ The source code is freely available on GitHub in the repository [COHI-Player-Uni
 
 ### Version history
 
-The COHI-Player was written by Claus Peter Gallenmiller (CPG) and has been developed further together with [radiolab81](https://github.com/radiolab81) (RL81) since version 1.1 (see [community projects](/en/docs/documentation/projekte/)). The most important steps according to the [README](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md):
-
-| Version | Date | New |
-|---|---|---|
-| 1.0.0 | | first version (CPG) |
-| 1.1.0 | 10.11.2026 | output to smiSDR and parlioSDR with DAC widths of 8 to 14 bit (RL81) |
-| 1.1.1 | 11.11.2026 | remote control of the field strength of every station and thunderstorm simulation (sferics) via the AMWaveSynth protocol, coupling to the AMWaveSynthPropagationSimulator (RL81) |
-| 1.2.0 | 12.11.2026 | these extensions adopted into the main line; new: extended M3U station lists and level adjustment of the live part |
-| 1.2.1 | 16.11.2026 | real-time pacing of the live output, fixes stuttering of COHI-Stream with smiSDR/parlioSDR (RL81) |
-| 1.2.2 | 20.11.2026 | installer for Linux and sample files in M3U format (CPG) |
-| 1.2.3 | 22.11.2026 | I/Q baseband streaming for smiSDR with FPGA digital upconverter (RL81) |
-| 1.2.4 | 23.11.2026 | real-time pacing also in the pure COHI-Player mode for smooth playback with smiSDR/parlioSDR (RL81) |
-| 1.2.5 | 26.11.2026 | installer: optional sample files, optional installation of the AMWaveSynthPropagationSimulator, update check and self-update, German/English user interface (CPG) |
+The COHI-Player was written by Claus Peter Gallenmiller (CPG) and has been developed further together with [radiolab81](https://github.com/radiolab81) (RL81) since version 1.1 (see [community projects](/en/docs/documentation/projekte/)). A descrition of the most important steps can be found in the [README](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md).
 
 <!-- comment -->

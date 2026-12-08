@@ -99,10 +99,9 @@ We are happy to add your own lists. **Contact:** see [About COHIRADIA](/en/about
 
 ### Notes on copyright
 
-The station lists only contain **references** (addresses) to audio sources, no audio data. COHIRADIA does not provide the linked content and holds no rights to it. The following notes are not legal advice.
+The station lists only contain **references** (addresses) to audio sources, no audio data. COHIRADIA does not provide the linked content and holds no rights to it.
 
-* Internet radio programmes and archive recordings are generally protected by copyright. The fact that content is freely accessible on the internet does not mean it may be used in any way.
-* When a station list is played, nothing is stored permanently; you listen to the source as in a browser, only through the old radio. Whoever creates an **IQ file** from protected titles with the synthesizer, however, makes a copy. Such a file must not be passed on or published without permission.
-* **Public playback** (museum, exhibition, demonstration, club evening) requires a licence in many countries, also for streams (e.g. via GEMA, AKM or SUISA). Please clarify this before such use.
-* **archive.org:** The rights are stated for every item (licence field or description) and vary greatly. Example: of the two recordings of the farewell broadcasts of Radio Netherlands on 29 June 2012, one is licensed under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/) (non-commercial), the other bears the note "© Radio Netherlands Worldwide (now RNW Media)". Some items, such as the contributions "50 Jahre Saarländischer Rundfunk", contain no licence information at all.
-* The station lists on this page have been compiled to the best of our knowledge. If you are a rights holder and would like a reference removed, please write to us (see [contact](/en/about/#contact)).
+* Web radio programs and archived recordings are generally protected by copyright. The fact that content is freely accessible on the Internet does not mean it may be used at will. The responsibility for complying with copyright laws rests solely with the user.
+* When playing a station list, nothing is permanently saved; you listen to the source just as you would in a browser, only through your old radio.
+* The station lists on this page have been compiled to the best of our knowledge. If you are a rights holder and would like a link removed, please contact us (see [Contact](/de/about/#kontakt)).
+

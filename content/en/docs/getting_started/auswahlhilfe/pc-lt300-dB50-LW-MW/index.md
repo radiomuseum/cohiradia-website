@@ -9,8 +9,6 @@ description: >
     Selection for < 300€ (excluding PC), max. SNR with 29 equally strong carriers approx. 50dB, suitable for LW, MW and SW 49m at favorable sampling rates
 ---
 
-Note: This variant has been tested least so far, therefore little experience available.
-
 **Alternative options at this performance level:**
 
 currently none

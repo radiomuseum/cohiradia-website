@@ -20,13 +20,16 @@ In addition to COHIRADIA, the following archives are known to also contain inter
 
 ## Cooperation with radiolab81
 
-Since November 2026 COHIRADIA has been working with [radiolab81](https://github.com/radiolab81). Results of this cooperation have gone directly into the [COHI-Player](/en/docs/documentation/software/#cohi-player) (versions according to the README of the COHI-Player):
+Since November 2026, COHIRADIA has been collaborating very successfully with [radiolab81](https://github.com/radiolab81). The results of this collaboration have been directly incorporated into the [COHI Player](/de/docs/documentation/software/#cohi-player), which has been enhanced with the following features:
 
-* **1.1.0 / 1.2.0:** output to smiSDR and parlioSDR with DAC widths of 8 to 14 bit
-* **1.1.1 / 1.2.0:** remote control of the field strength of every station and thunderstorm simulation (sferics) via the protocol of AMWaveSynth, coupling to the AMWaveSynthPropagationSimulator
-* **1.2.1 / 1.2.4:** real-time pacing of the output for smooth playback with smiSDR and parlioSDR
-* **1.2.3:** I/Q baseband streaming for smiSDR with FPGA digital upconverter
-* **1.2.5:** the installer of the COHI-Player can optionally also install the AMWaveSynthPropagationSimulator.
+* Support for output to the smiSDR and parlioSDR DAC hardware in all variants
+
+* Interface to the AMWaveSynthPropagationSimulator propagation and thunderstorm simulator
+
+* Support for AM stereo using the Motorola C-QUAM method in the special am-stereo-cquam feature line
+
+A detailed list of features and their descriptions can be found in the [README.md file](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md) in the GitHub repository.
+
 
 AMWaveSynth itself is not part of the COHI-Player: its control protocol was adopted. The AMWaveSynthPropagationSimulator is a separate program that can run on the same or another computer and sends its values to the COHI-Player via the network.
 
