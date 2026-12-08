@@ -28,3 +28,5 @@ With this release, we’ve made a real quantum leap forward, and we’d be delig
 The website has been updated accordingly so that information about the new versions is clearly presented, and the installation instructions have also been modified accordingly.
 
 COHIRADIA hopes you enjoy using the new tools.
+
+{{< video_ext_v2 url="https://cohiradia.radiomuseum.org/download/docs/ressources_webpage/COHI_Player_and_Atwaterkent10_20261208_h264.mp4" width="60%" align="left" showframe_time="5" caption="**Video:** COHI-Player playing a webstream-spectrum on an Atwater Kent 10 from 1924" >}}
