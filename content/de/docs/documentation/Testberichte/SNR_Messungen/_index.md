@@ -7,6 +7,10 @@ description: >
   SNR Messungen an Signalwandlern durch W. BArteczek, C. P. Gallenmiller und H. Scharfetter
 ---
 
+<div class="alert alert-info" role="alert">
+<strong>Hinweis zum Softwarestand:</strong> Die Messungen stammen vom Februar 2026 und wurden mit den damaligen Programmversionen durchgeführt (COHIWizard bis 2.2 mit den heutigen Referenztreibern, COHI-Player mini). Messungen mit den Universal-Treibern des COHIWizard ab 2.3, dem aktuellen COHI-Player und den neuen Signalwandlern smiSDR und parlioSDR stehen noch aus.
+</div>
+
 ## Theoretisch erwartete Werte
 
 Für einen N-Bit-Wanler errechnet sich die theoretische SNR zu:
@@ -15,9 +19,9 @@ Für einen N-Bit-Wanler errechnet sich die theoretische SNR zu:
 
 Diese Rechnung bezieht die Nutz-Signalleistung auf die Rauschleistung im gesamten abgetasteten Band.
 
-Für das OSMO-fl2k ergeben sich mit N = 8 theoretisch knapp 50dB SNR bei Vollaussteuerung. Da die Abtastrate typischerweise mit 10MS/s gewählt wird, bezieht sich das gemäß Nyquist-Theorem auf eine nutzbare Bandbreite von max. 5MHz. Die MW-Aufzeichnungen besizten eine Bandbreite von 1.25MHz, daher liegt 4-faches Oversampling vor, was einen SNR-Gewinn von 6dB ermöglicht. Daher sind bei optimaler Aussteuerung mit dem fl2k-System im MW-Band effektiv knapp 56 dB zu erwarten. 
+Für das OSMO-fl2k ergeben sich mit N = 8 theoretisch knapp 50dB SNR bei Vollaussteuerung. Da die Abtastrate typischerweise mit 10MS/s gewählt wird, bezieht sich das gemäß Nyquist-Theorem auf eine nutzbare Bandbreite von max. 5MHz. Die MW-Aufzeichnungen besitzen eine Bandbreite von 1.25MHz, daher liegt 4-faches Oversampling vor, was einen SNR-Gewinn von 6dB ermöglicht. Daher sind bei optimaler Aussteuerung mit dem fl2k-System im MW-Band effektiv knapp 56 dB zu erwarten. 
  
-Für das STEMLAB ergeben sich 86dB Grund-SNR. Bei deutlich höherem Oversampling von 100 (die Abtastrate ist 125MS/s) ergit das einen SNR-Gewinn von 20dB. Daher müsste die SNR effektiv 106dB betragen
+Für das STEMLAB ergeben sich 86dB Grund-SNR. Bei deutlich höherem Oversampling von 100 (die Abtastrate ist 125MS/s) ergibt das einen SNR-Gewinn von 20dB. Daher müsste die SNR effektiv 106dB betragen.
  
 ## Messungen mit SDR (H. Scharfetter):
 
@@ -166,7 +170,7 @@ Abb. 8a: Spektrum RM2006B_part1 mit STEMLAB und COHIWizard auf LINUX-PC.
 
 Abb. 8b: Spektrum AM2 mit STEMLAB und COHI COHIWizard auf LINUX-PC.
 
-Besonders interessant ist ein Vergleich zwischen COHIWizard und der aktuell auf radio-bastler.de verfügbaren GNU Radio-Abspielsoftware für fl2k. Beide wurden sowohl auf einem Linux-PC als auch auf dem RaspberryPi 5 angestellt, wobei zwischen PC und Raspberry Pi keine relevanten Unterschiede festgestellt wurden. Daher werden die Ergebnisse nur für einen Raspberry Pi dargestellt. Die Tests wurden für 3 verschiedene Signale angestellt: 
+Besonders interessant ist ein Vergleich zwischen COHIWizard und der damals (Februar 2026) auf radio-bastler.de verfügbaren GNU Radio-Abspielsoftware für fl2k. Beide wurden sowohl auf einem Linux-PC als auch auf dem RaspberryPi 5 angestellt, wobei zwischen PC und Raspberry Pi keine relevanten Unterschiede festgestellt wurden. Daher werden die Ergebnisse nur für einen Raspberry Pi dargestellt. Die Tests wurden für 3 verschiedene Signale angestellt: 
 1) RM2006B_part1 aus dem COHIRADIA-Archiv 
 2) synthetisches AM2 mit 29 Trägern wie unter Paragraph 1 
 3) synthetisches Spektrum mit 14 Trägern mit Radiosendungen aus den 70er-Jahren, Kurzbezeichnung 'Europa 1'

@@ -7,6 +7,10 @@ description: >
 
 ---
 
+## Addendum: status from COHIWizard 2.3
+
+From version 2.3 on, besides the previous driver (now the reference driver `ADALM2000`) there is the universal driver `ADALM2000_universal`. It does the computationally expensive parts in a C++ library and also supports mixing in internet radio streams and audio files. The required library libm2k is installed automatically by the setup tool. Because of the missing anti-aliasing filters (see below), the user manual still recommends an external low-pass filter between the ADALM2000 and the receiver with a cut-off frequency of about 1.7 – 1.8 MHz; good experience exists with a passive Butterworth filter of 4th order. The following field report refers to versions 2.2.4 and 2.2.5.
+
 ## Field Report on the Use of the ADALM2000
 
 T. Nickel reported on the operation of an ADALM2000 on a Windows PC running COHIWizard version 2.2.4. He was able to successfully play back some recordings, but noticed additional noise and AVC malfunctions with certain synthetic recordings. 

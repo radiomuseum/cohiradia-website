@@ -23,7 +23,7 @@ COHIRADIA verfolgt im Wesentlichen drei Ziele:
 
 
 ## Kontakt
-Der Projektkoortinator von COHIRADIA ist Hermann Scharfetter. Als Mitglied des rmorg können Sie über sein [Profil](https://www.radiomuseum.org/dsp_profile.cfm?Member_Id=3642), als Gast per [email](mailto:hermann.scharfetter@gmail.com) gerne mit ihm in Kontakt treten um z.B. Fragen zu stellen, eigene Aufnahmen für das Archiv vorzuschlagen oder das Projekt gemeinsam mit ihm weiterzuentwickeln.
+Der Projektkoortinator von COHIRADIA ist Hermann Scharfetter. Als Mitglied des rmorg können Sie über sein [Profil](https://www.radiomuseum.org/dsp_profile.cfm?Member_Id=3642), als Gast per [email](mailto:hermann.scharfetter@gmail.com) gerne mit ihm in Kontakt treten um z.B. Fragen zu stellen, eigene Aufnahmen für das Archiv vorzuschlagen oder das Projekt gemeinsam mit ihm weiterzuentwickeln. Bei Fragen zur Jukebox und Webradio-Unterstützung ist Claus Peter Gallenmiller über sein [Profil](https://www.radiomuseum.org/dsp_profile.cfm?Member_Id=318) oder per [email](mailto:cpg-radio@gmx.de) die richtige Ansprechperson.
 
 
 <a id="Jukebox"></a>

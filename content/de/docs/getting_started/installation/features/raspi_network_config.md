@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein raspi_network_config"
 ---
 
 ## Konfiguration der Netzwerkparameter

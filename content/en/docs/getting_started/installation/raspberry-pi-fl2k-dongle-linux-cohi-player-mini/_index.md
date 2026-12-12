@@ -9,6 +9,10 @@ _build:
 description: >
   Installation guide for: Raspberry-Pi with fl2k dongle signal converter under Linux with COHI-Player
 features:
+  - bom_title
+  - bom_raspi
+  - bom_fl2k
+  - bom_common
   - step_1
   - Preface_Raspi
   - title_Raspi4

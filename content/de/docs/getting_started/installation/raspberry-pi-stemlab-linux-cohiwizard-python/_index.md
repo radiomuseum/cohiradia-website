@@ -1,5 +1,5 @@
 ---
-title: Raspberry-Pi + STEMLAB + Linux + COHIWizard Python
+title: Raspberry Pi 5 + STEMLAB + Linux + COHIWizard Python
 linkTitle: Raspberry-Pi / STEMLAB / Linux / COHIWizard Python
 date: 2026-01-28
 weight: 16
@@ -9,6 +9,10 @@ _build:
 description: >
   Installationsanleitung für: Raspberry-Pi mit STEMLAB Signalwandler unter Linux mit COHIWizard Python
 features:
+  - bom_title
+  - bom_raspi
+  - bom_stemlab
+  - bom_common
   - schritt_1
   - stemlab_SDcard_WINDOWS
   - stemlab_SDcard_LINUX_asalternative
@@ -22,6 +26,3 @@ features:
   - finish
 ---
 
-<!-- Diese Kombination ist im Installations-Guide vorübergehend deaktiviert (siehe layouts/shortcodes/installation-guide.html), bis die Tests abgeschlossen sind. -->
-
-**Hinweis:** Diese Konfiguration befindet sich derzeit in Erprobung.

@@ -8,6 +8,10 @@ _build:
 description: >
   Installation guide for: PC with STEMLAB signal converter under Windows with COHI-Player
 features:
+  - bom_title
+  - bom_pc
+  - bom_stemlab
+  - bom_common
   - step_1
   - stemlab_SDcard_WINDOWS
   - step_2

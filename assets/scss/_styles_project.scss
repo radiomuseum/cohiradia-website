@@ -113,3 +113,19 @@ main {
   &__date { color: #999; }
   &__all { color: #a0d440; }
 }
+
+// Stücklisten in den Installationsanleitungen (Bausteine bom_*): Zeilen durch
+// eine Linie voneinander abheben, Spalten mit mehr Abstand
+table.bom-table {
+  margin-bottom: 1rem;
+
+  th,
+  td {
+    padding: 0.35rem 1.5rem 0.35rem 0;
+    vertical-align: top;
+  }
+
+  tbody tr {
+    border-bottom: 1px solid var(--bs-border-color);
+  }
+}

@@ -8,6 +8,10 @@ _build:
 description: >
   Installationsanleitung für: PC mit STEMLAB Signalwandler unter Linux mit COHI-Player
 features:
+  - bom_title
+  - bom_pc
+  - bom_stemlab
+  - bom_common
   - schritt_1
   - stemlab_SDcard_LINUX
   - schritt_2

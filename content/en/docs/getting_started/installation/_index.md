@@ -20,13 +20,13 @@ The following table shows an overview of the available combinations:
 
 | Control Computer | Signal Converter | OS      | Software           |
 |------------------|------------------|---------|-------------------|
-| PC               | STEMLAB          | Windows | COHIWizard exe     |
+| PC               | STEMLAB          | Windows | COHIWizard (exe) |
 | PC               | STEMLAB          | Windows | COHIWizard Python     |
 | PC               | STEMLAB          | Linux   | COHIWizard Python  |
-| PC               | fl2k Dongle      | Windows | COHIWizard exe     |
+| PC               | fl2k Dongle      | Windows | COHIWizard (exe) |
 | PC               | fl2k Dongle      | Windows | COHIWizard Python     |
 | PC               | fl2k Dongle      | Linux   | COHIWizard Python     |
-| PC               | ADALM2000        | Windows | COHIWizard exe     |
+| PC               | ADALM2000        | Windows | COHIWizard (exe) |
 | PC               | ADALM2000        | Windows | COHIWizard Python     |
 | PC               | ADALM2000        | Linux   | COHIWizard Python     |
 | PC               | STEMLAB          | Linux   | COHI-Player   |
@@ -34,11 +34,11 @@ The following table shows an overview of the available combinations:
 | PC               | fl2k Dongle      | Linux   | COHI-Player   |
 | Raspberry Pi     | STEMLAB          | Linux   | COHI-Player   |
 | Raspberry Pi     | fl2k Dongle      | Linux   | COHI-Player   |
-
-<!-- Temporarily disabled (COHIWizard is not pre-installed on the new Raspberry Pi images, testing pending):
 | Raspberry Pi     | STEMLAB          | Linux   | COHIWizard Python  |
 | Raspberry Pi     | fl2k Dongle      | Linux   | COHIWizard Python  |
--->
+
+**Note:** COHIWizard on the Raspberry Pi requires a Raspberry Pi 5; the Raspberry Pi 4 is not suitable for it.
+
 
 **Note:** These combinations are currently available. More combinations can follow on availability of new hard/software components.
 

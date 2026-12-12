@@ -47,9 +47,9 @@ Figure 1 shows a balun used by C.P. Gallenmiller, where both windings consist of
 
 ## Inductive Coupling
 
-This requires a transmit coil, which is oriented so that its axis lies as close as possible on the axis of the receiver's receiving coil for optimal coupling. This coil is best made in the form of a not too small loop with typically one to a few turns. This coil must be driven by a suitable driver amplifier.
+This requires a transmit coil, which is oriented so that its axis lies as close as possible on the axis of the receiver's receiving coil for optimal coupling. This coil is best made in the form of a not too small loop with typically one to a few turns. It is possible to drive a coil directly from a fl2k-OSMO dongle or a STEMLAB125-14. However, it is recommendable to place a resistor in series with the coil in order not to overload the SDR-output. Values between 30 - 50 \(\Omega\) have been tested together with coils of 10cm diameter and 6 -8 turns. The distance between coil and receiver, however, needs to be very small, usually below 10cm. For bridging larger distances of, say, 1 - 2 m, the coil must be driven by a suitable driver amplifier.
 
-Fig. 2 shows an arrangement implemented by H. Scharfetter with a collapsible diamond-shaped loop made of brass rods, specially built for mobile use.
+Fig. 2 shows such an arrangement implemented by H. Scharfetter with a collapsible diamond-shaped loop made of brass rods, specially built for mobile use.
 
 {{% imgproc rahmenantenne_tx Fit "600x600 webp" %}}
 *Figure 2:* Collapsible loop antenna with one turn. The receiver is a transistor radio with ferrite antenna. Power is supplied here via a 9V battery.

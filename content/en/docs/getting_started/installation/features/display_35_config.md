@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein display_35_config"
 ---
 
 ## OPTIONAL: Configuring the 3.5" display driver {#optional-display-driver}
