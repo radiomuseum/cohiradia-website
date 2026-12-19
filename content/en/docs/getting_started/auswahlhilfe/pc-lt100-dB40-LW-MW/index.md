@@ -22,13 +22,20 @@ currently none
 **Disadvantages:**
 
 * only 8 bit resolution, therefore SNR limited, but sufficient for most LW and MW bands
-* data rate limited by USB port; max. usable frequency is limited depending on operating system, for details see ['here']({{< relref "/docs/documentation/Testberichte/OSMO_fl2k_Frequenzabdeckung/_index.md" >}})
+* data rate limited by USB port. With the universal driver of COHIWizard from version 2.3, not too high-frequency SW bands are also possible on current PCs; the limitations in the ['test report']({{< relref "/docs/documentation/Testberichte/OSMO_fl2k_Frequenzabdeckung/_index.md" >}}) refer to the older driver `fl2k_stream`.
 * higher computing power required on the PC than with FPGA-based systems
 * only USB/VGA dongles with Fresco chipset supported, availability limited due to end of production, future uncertain.
 
 **Software support:**
 
-COHIWizard, [COHI-Player](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md) (incl. internet radio streams) and solutions from other communities such as radio-bastler.de via GNU Radio support
+COHIWizard (from version 2.3 also with internet radio streams and station lists), [COHI-Player](https://github.com/CPG-Archive/COHI-Player-Universal/blob/master/README.md) (incl. internet radio streams and station lists)
+
+**Please note:**
+
+* When mixing internet radio streams or audio files into an IQ recording, place the carriers exactly on the 9 kHz raster of the recording, otherwise whistling tones occur.
+* A wired LAN connection is recommended for internet radio streams.
+* The COHI-Player only plays recordings whose file name ends with `_0.wav`.
+* Under Windows the COHI-Player only plays IQ recordings; internet radio streams under Windows are offered by COHIWizard.
 
 
 **Audio sample for test listening:**

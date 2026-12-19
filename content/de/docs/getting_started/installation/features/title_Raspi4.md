@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein title_Raspi4"
 ---
 
 #### Wenn Sie einen Raspberry Pi 4 oder 5 mit einem der beiden 3,5"-Displays verwenden:

@@ -7,6 +7,10 @@ description: >
   SNR measurements on signal converters by W. Barteczek, C. P. Gallenmiller, and H. Scharfetter
 ---
 
+<div class="alert alert-info" role="alert">
+<strong>Note on the software version:</strong> The measurements date from February 2026 and were made with the program versions of that time (COHIWizard up to 2.2 with today's reference drivers, COHI-Player mini). Measurements with the universal drivers of COHIWizard from 2.3, the current COHI-Player and the new signal converters smiSDR and parlioSDR are still pending.
+</div>
+
 ## Theoretically Expected Values
 
 For an N-bit converter, the theoretical SNR is calculated as:
@@ -161,7 +165,7 @@ Fig. 8a: Spectrum RM2006B_part1 with STEMLAB and COHIWizard on LINUX PC.
 
 Fig. 8b: Spectrum AM2 with STEMLAB and COHIWizard on LINUX PC.
 
-Particularly interesting is a comparison between COHIWizard and the GNU Radio playback software for fl2k currently available on radio-bastler.de. Both were tested on a Linux PC as well as on the Raspberry Pi 5, with no relevant differences found between PC and Raspberry Pi. Therefore, the results are only shown for a Raspberry Pi. The tests were conducted for 3 different signals:
+Particularly interesting is a comparison between COHIWizard and the GNU Radio playback software for fl2k available on radio-bastler.de at that time (February 2026). Both were tested on a Linux PC as well as on the Raspberry Pi 5, with no relevant differences found between PC and Raspberry Pi. Therefore, the results are only shown for a Raspberry Pi. The tests were conducted for 3 different signals:
 1) RM2006B_part1 from the COHIRADIA archive
 2) synthetic AM2 with 29 carriers as in Section 1
 3) synthetic spectrum with 14 carriers with radio broadcasts from the 70s, abbreviated 'Europa 1'

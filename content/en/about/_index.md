@@ -24,7 +24,7 @@ COHIRADIA essentially pursues three goals:
 
 
 ## Contact
-The project coordinator of COHIRADIA is Hermann Scharfetter. As a member of rmorg, you can contact him via his [profile](https://www.radiomuseum.org/dsp_profile.cfm?Member_Id=3642), or as a guest via [email](mailto:hermann.scharfetter@gmail.com) to ask questions, propose your own recordings for the archive, or to further develop the project together with him.
+The project coordinator of COHIRADIA is Hermann Scharfetter. As a member of rmorg, you can contact him via his [profile](https://www.radiomuseum.org/dsp_profile.cfm?Member_Id=3642), or as a guest via [email](mailto:hermann.scharfetter@gmail.com) to ask questions, propose your own recordings for the archive, or to further develop the project together with him. If you have any questions about the jukebox or web radio support, Claus Peter Gallenmiller is the right person to contact via his [profile](https://www.radiomuseum.org/dsp_profile.cfm?Member_Id=318) or by [email](mailto:cpg-radio@gmx.de).
 
 
 <a id="Jukebox"></a>

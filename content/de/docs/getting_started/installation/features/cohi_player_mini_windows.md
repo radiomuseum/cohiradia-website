@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein cohi_player_mini_windows"
 ---
 
 ## COHI-Player als Python-Version für Windows installieren

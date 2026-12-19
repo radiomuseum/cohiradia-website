@@ -9,6 +9,10 @@ _build:
 description: >
   Installationsanleitung für: Raspberry-Pi mit STEMLAB Signalwandler mit COHI-Player
 features:
+  - bom_title
+  - bom_raspi
+  - bom_stemlab
+  - bom_common
   - schritt_1
   - stemlab_SDcard_WINDOWS
   - stemlab_SDcard_LINUX_asalternative

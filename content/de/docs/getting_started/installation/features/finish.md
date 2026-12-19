@@ -1,11 +1,12 @@
 ---
-title: "schritt_1.md"
+title: "finish"
 nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein finish"
 ---
 
-## Nun ist alles fertig installiert.
+## Die Installation ist nun vollständig abgeschlossen.
 
-Die einzelnen Komponenten können verbunden werden, danach ist das System betriebsbereit.
+Die einzelnen Komponenten können nun miteinander verbunden werden; danach ist das System betriebsbereit.

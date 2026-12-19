@@ -7,6 +7,10 @@ description: >
 
 ---
 
+## Nachtrag: Stand ab COHIWizard 2.3
+
+Ab Version 2.3 gibt es neben dem bisherigen Treiber (heute Referenztreiber `ADALM2000`) den Universal-Treiber `ADALM2000_universal`. Er erledigt die rechenintensiven Teile in einer C++-Bibliothek und unterstützt auch das Zumischen von Webradio-Streams und Audiodateien. Die benötigte Bibliothek libm2k installiert das Setup-Tool automatisch. Wegen der fehlenden Anti-Aliasing-Filter (siehe unten) empfiehlt das Benutzerhandbuch weiterhin einen externen Tiefpass zwischen ADALM2000 und Empfänger mit einer Grenzfrequenz von etwa 1,7 – 1,8 MHz; gute Erfahrungen gibt es mit einem passiven Butterworth-Filter 4. Ordnung. Der folgende Erfahrungsbericht bezieht sich auf die Versionen 2.2.4 und 2.2.5.
+
 ## Erfahrungsbericht zum Einsatz des ADALM2000
 
 T. Nickel berichtete über den Betrieb eines ADALM2000 an einem Windows-PC mit der COHIWizard-Version 2.2.4. Er konnte einige Aufzeichnungen erfolgreich wiedergeben, stellte jedoch bei bestimmten synthetischen Aufnahmen zusätzliches Rauschen sowie Fehlfunktionen der AVC fest. 

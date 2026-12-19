@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein Preface_Raspi_Wizard"
 ---
 
 ### Bereiten Sie die SD-Karte mit dem Betriebssystem für den Raspberry Pi vor:

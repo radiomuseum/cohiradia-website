@@ -4,6 +4,7 @@ nav_exclude: true
 _build:
   list: never
   render: always
+description: "Baustein fl2k_raspi"
 ---
 
 ## Connecting the fl2k dongle

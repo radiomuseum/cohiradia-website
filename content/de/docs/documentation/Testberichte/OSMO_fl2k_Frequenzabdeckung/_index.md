@@ -7,6 +7,10 @@ description: >
 
 ---
 
+<div class="alert alert-info" role="alert">
+<strong>Hinweis zum Softwarestand:</strong> Die folgenden Messungen wurden mit dem COHIWizard bis Version 2.2 und dessen fl2k-Treiber <code>fl2k_stream</code> (ffmpeg-Pipeline) durchgeführt. Ab Version 2.3 gibt es den Universal-Treiber <code>fl2k_universal</code>, der die Umrechnung mit einem Polyphasenfilter in einer C++-Bibliothek erledigt. Damit entfallen viele der hier beschriebenen Einschränkungen; sehr hochfrequente KW-Bänder (z. B. 22 m) funktionieren aber auch damit nicht gut. Neue Messungen mit dem Universal-Treiber folgen.
+</div>
+
 ## Allgemeines:
 
 Der OSMO-fl2k USB-VGA-Konverter erfreut sich aufgrund seines geringen Preises einer gewissen Beliebtheit als Wiederabe-Signalwandler, hat aber natürlich Einschränkungen. Diese sollen hier erörtert werden. 
