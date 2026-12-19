@@ -17,5 +17,5 @@ Simplified hardware setup through SD card image published on the hardware page.
 
 <a href="https://www.radiomuseum.org/cohiradia/hardware.html" target="_blank">
   <img width="150" height="75" 
-       src="https://cohiradia.radiomuseum.org/download/data/Internal_data/RedPitaya.png" />
+       src="https://cohiradia.radiomuseum.org/download/docs/ressources_webpage/Gallery/Pictures/RedPitaya.png" />
 </a> 

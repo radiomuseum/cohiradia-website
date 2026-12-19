@@ -14,7 +14,7 @@ resources:
 *Verrücktes Video*, das mit Einsatz eines COHIRADIA-Playback gedreht wurde. Zuvor aufgezeichnetes Antennensignal zwecks stabiler Qualität eingekoppelt.
 
 <a href="https://youtu.be/TO7UMjGUK_A" target="_blank">
-  <img width="150" height="75" 
-       src="https://cohiradia.radiomuseum.org/download/data/Internal_data/YoutubevideoSC.png" />
+  <img width="150" 
+       src="/images/crazy_video_thumbnail.jpg" />
 </a>
 

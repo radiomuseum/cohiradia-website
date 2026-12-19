@@ -14,6 +14,6 @@ resources:
 *Crazy video* shot using COHIRADIA playback. Previously recorded antenna signal coupled in for stable quality.
 
 <a href="https://youtu.be/TO7UMjGUK_A" target="_blank">
-  <img width="150" height="75" 
-       src="https://cohiradia.radiomuseum.org/download/data/Internal_data/YoutubevideoSC.png" />
+  <img width="150" 
+       src="/images/crazy_video_thumbnail.jpg" />
 </a>
