@@ -110,10 +110,13 @@
       <strong id="labelDownload"></strong>
     </div>
     <div class="col-md-9">
-      <a href="" target="_blank" class="btn btn-secondary" id="downloadLink"></a>
-      {{- /* Nur für Abgemeldete. Der Download-Link bleibt für alle sichtbar, der Dienst leitet zum Login. */}}
-      <p class="small text-muted mt-2 mb-0" id="downloadAuthNotice" hidden>
+      {{- /* Download-Knopf nur für Angemeldete, Hinweis nur für Abgemeldete. Bis zur Antwort von /api/userinfo ist beides ausgeblendet.
+             Das ist nur Anzeige: Der Dienst prüft den Zugriff auf /view/recordings selbst. */}}
+      <a href="" target="_blank" class="btn btn-secondary" id="downloadLink" hidden></a>
+      <p class="mb-0" id="downloadAuthNotice" hidden>
         {{ T "auth_download_notice" }}
+        <a href="{{ site.Params.archiveBaseUrl }}/view/login?lang={{ $lang }}" id="downloadAuthLogin">{{ T "auth_sign_in" }}</a>
+        ·
         <a href="{{ site.Params.archiveBaseUrl }}/view/access?lang={{ $lang }}" target="_blank" rel="noopener">{{ T "auth_request_access" }}</a>
       </p>
     </div>
@@ -209,7 +212,13 @@
     const t = i18n[lang] || i18n.de;
 
     Cohiradia.userinfo.then(user => {
-      if (!user.authenticated) document.getElementById("downloadAuthNotice").hidden = false;
+      if (user.authenticated) {
+        document.getElementById("downloadLink").hidden = false;
+      } else {
+        const login = document.getElementById("downloadAuthLogin");
+        login.href += "&next=" + encodeURIComponent(location.href);
+        document.getElementById("downloadAuthNotice").hidden = false;
+      }
     });
 
     document.addEventListener("DOMContentLoaded", async function () {
