@@ -99,5 +99,3 @@ selection_guide_submit: → To the Selection Options
 # Sign-in (archive service)
 auth_sign_in: Sign in
 auth_sign_out: Sign out
-auth_download_notice: Downloads require you to sign in.
-auth_request_access: Request access
