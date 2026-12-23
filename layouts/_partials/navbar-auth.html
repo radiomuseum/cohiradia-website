@@ -1,0 +1,41 @@
+{{- /*
+  Anmeldestatus in der Navigation. Login, Logout und Sitzung liegen beim Archiv-Dienst.
+  Beide Zustände sind bis zur Antwort von /api/userinfo ausgeblendet. Der Platz ist reserviert,
+  damit die Navigation nicht springt (siehe .td-navbar__auth in _styles_project.scss).
+*/ -}}
+{{- $archive := site.Params.archiveBaseUrl -}}
+{{- $lang := site.Language.Lang -}}
+<div class="td-navbar__auth-inner" id="navAuth"
+     data-login-url="{{ $archive }}/view/login?lang={{ $lang }}">
+  <a class="nav-link td-navbar__auth-login" id="navAuthLogin" href="{{ $archive }}/view/login?lang={{ $lang }}" hidden>
+    <i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i>
+    <span>{{ T "auth_sign_in" }}</span>
+  </a>
+  <form class="td-navbar__auth-session" id="navAuthSession" method="post" action="{{ $archive }}/view/logout" hidden>
+    <input type="hidden" name="next" value="">
+    <span class="td-navbar__auth-name" id="navAuthName"></span>
+    <button type="submit" class="nav-link btn btn-link td-navbar__auth-logout">{{ T "auth_sign_out" }}</button>
+  </form>
+</div>
+<script>
+  (function () {
+    var root = document.getElementById("navAuth");
+    if (!root || !window.Cohiradia || !Cohiradia.userinfo) return;
+    Cohiradia.userinfo.then(function (user) {
+      var here = location.href;
+      if (user.authenticated) {
+        var form = document.getElementById("navAuthSession");
+        form.elements.next.value = here;
+        var name = document.getElementById("navAuthName");
+        name.textContent = user.name;
+        name.title = user.name;
+        form.hidden = false;
+      } else {
+        var login = document.getElementById("navAuthLogin");
+        login.href = root.dataset.loginUrl + "&next=" + encodeURIComponent(here);
+        login.hidden = false;
+      }
+      root.parentNode.classList.add("is-ready");
+    });
+  })();
+</script>

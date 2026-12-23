@@ -100,6 +100,9 @@ params:
     taxonomyPageHeader: [tags, categories]
 
   privacy_policy: https://www.radiomuseum.org/dsp_imprint.cfm?language_id=1
+
+  # Archiv-Dienst: API (/api/metadata, /api/userinfo), Aufnahmen (/view/recordings), Login und Zugangsantrag
+  archiveBaseUrl: https://archive.cohiradia.org
   # First one is picked as the Twitter card image if not set on page.
   # images: [images/project-illustration.png]
 

@@ -111,6 +111,11 @@
     </div>
     <div class="col-md-9">
       <a href="" target="_blank" class="btn btn-secondary" id="downloadLink"></a>
+      {{- /* Nur für Abgemeldete. Der Download-Link bleibt für alle sichtbar, der Dienst leitet zum Login. */}}
+      <p class="small text-muted mt-2 mb-0" id="downloadAuthNotice" hidden>
+        {{ T "auth_download_notice" }}
+        <a href="{{ site.Params.archiveBaseUrl }}/view/access?lang={{ $lang }}" target="_blank" rel="noopener">{{ T "auth_request_access" }}</a>
+      </p>
     </div>
   </div>
 
@@ -202,6 +207,10 @@
     };
 
     const t = i18n[lang] || i18n.de;
+
+    Cohiradia.userinfo.then(user => {
+      if (!user.authenticated) document.getElementById("downloadAuthNotice").hidden = false;
+    });
 
     document.addEventListener("DOMContentLoaded", async function () {
       // Set labels

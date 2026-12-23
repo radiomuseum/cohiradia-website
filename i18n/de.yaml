@@ -100,3 +100,8 @@ selection_guide_am_bands: sicher bespielbare AM-Bänder
 selection_guide_all_bands: alle AM-Bänder
 selection_guide_reset_selection: Auswahl zurücksetzen
 selection_guide_submit: → Zu den Auswahlmöglichkeiten
+# Anmeldung (Archiv-Dienst)
+auth_sign_in: Anmelden
+auth_sign_out: Abmelden
+auth_download_notice: Für Downloads ist eine Anmeldung nötig.
+auth_request_access: Zugang beantragen

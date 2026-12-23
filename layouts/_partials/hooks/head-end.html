@@ -1,0 +1,33 @@
+{{- /*
+  Archiv-Dienst und Anmeldestatus.
+  - Cohiradia.baseUrl: Adresse des Archiv-Dienstes (Site-Parameter archiveBaseUrl).
+  - Cohiradia.userinfo: Promise mit {authenticated, name, roles}. Genau eine Abfrage pro Seitenaufruf.
+    Bei Netzwerk- oder CORS-Fehlern gilt der Benutzer als abgemeldet. Nichts wird gespeichert.
+  Der Status steuert nur die Anzeige. Die Zugriffe prüft der Dienst selbst.
+*/ -}}
+<script>
+  window.Cohiradia = window.Cohiradia || {};
+  Cohiradia.baseUrl = {{ site.Params.archiveBaseUrl }};
+  Cohiradia.userinfo = (function () {
+    var signedOut = { authenticated: false };
+    {{- if hugo.IsServer }}
+    // Nur unter "hugo server": angemeldeten Zustand simulieren, z. B. ?authsim=Hans oder ?authsim=Hans&authsimrole=admin
+    var sim = new URLSearchParams(location.search);
+    if (sim.has("authsim")) {
+      var simRoles = sim.get("authsimrole") === "admin" ? ["admin", "user"] : ["user"];
+      return Promise.resolve(sim.get("authsim") ? { authenticated: true, name: sim.get("authsim"), roles: simRoles } : signedOut);
+    }
+    {{- end }}
+    return fetch(Cohiradia.baseUrl + "/api/userinfo", { credentials: "include" })
+      .then(function (res) { return res.ok ? res.json() : signedOut; })
+      .then(function (data) {
+        if (!data || data.authenticated !== true) return signedOut;
+        return {
+          authenticated: true,
+          name: typeof data.name === "string" ? data.name : "",
+          roles: Array.isArray(data.roles) ? data.roles : []
+        };
+      })
+      .catch(function () { return signedOut; });
+  })();
+</script>

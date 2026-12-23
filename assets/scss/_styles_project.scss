@@ -129,3 +129,48 @@ table.bom-table {
     border-bottom: 1px solid var(--bs-border-color);
   }
 }
+
+// Anmeldestatus in der Navigation (layouts/_partials/navbar-auth.html).
+// Platz ist von Anfang an reserviert und der Inhalt bis zur Antwort unsichtbar,
+// damit die Navigation nicht springt.
+.td-navbar__auth {
+  display: flex;
+  align-items: center;
+  min-width: 11rem;
+  visibility: hidden;
+
+  &.is-ready {
+    visibility: visible;
+  }
+
+  .td-navbar__auth-inner,
+  .td-navbar__auth-session {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin: 0;
+  }
+
+  .td-navbar__auth-login,
+  .td-navbar__auth-name,
+  .td-navbar__auth-logout {
+    white-space: nowrap;
+  }
+
+  .td-navbar__auth-name {
+    max-width: 7rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: var(--bs-navbar-color, rgba(255, 255, 255, 0.75));
+  }
+
+  .td-navbar__auth-logout {
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+}
