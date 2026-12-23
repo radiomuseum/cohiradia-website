@@ -45,7 +45,7 @@
       if (!yearTabs || !yearTabsContent) return;
 
       try {
-        const response = await fetch("https://cohiradia.radiomuseum.org/api/metadata");
+        const response = await fetch(`${Cohiradia.baseUrl}/api/metadata`);
         const data = await response.json();
 
         // Filter and group by year

@@ -1,7 +1,7 @@
 // Cohiradia Radio Archive base JavaScript
 window.Cohiradia = window.Cohiradia || {};
 
-Cohiradia.baseUrl = "https://cohiradia.radiomuseum.org";
+Cohiradia.baseUrl = "https://archive.cohiradia.org";
 
 Cohiradia.users = {
     "0": "-",
