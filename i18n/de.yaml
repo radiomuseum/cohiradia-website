@@ -103,3 +103,8 @@ selection_guide_submit: → Zu den Auswahlmöglichkeiten
 # Anmeldung (Archiv-Dienst)
 auth_sign_in: Anmelden
 auth_sign_out: Abmelden
+auth_menu: Profil und Darstellung
+theme_label: Darstellung
+theme_light: Hell
+theme_dark: Dunkel
+theme_auto: Auto

@@ -1,4 +1,4 @@
-{{- /* Kopie von Docsy v0.13.0 layouts/_partials/navbar.html, ergänzt um den Anmeldestatus (navbar-auth.html). Bei Docsy-Updates abgleichen. */ -}}
+{{- /* Kopie von Docsy v0.13.0 layouts/_partials/navbar.html, theme-toggler ersetzt durch das Profilmenü (navbar-auth.html). Bei Docsy-Updates abgleichen. */ -}}
 {{ $cover := and
     (.HasShortcode "blocks/cover")
     (not .Site.Params.ui.navbar_translucent_over_cover_disable)
@@ -59,13 +59,7 @@
         {{ partial "navbar-lang-selector.html" . -}}
       </li>
       {{ end -}}
-      {{- $darkMode := partialCached "dark-mode-config.html" "dark-mode-global" -}}
-      {{ if $darkMode.showMenu -}}
-      <li class="nav-item td-navbar__light-dark-menu">
-        {{ partial "theme-toggler" . }}
-      </li>
-      {{ end -}}
-      {{- /* Cohiradia: Anmeldestatus (Archiv-Dienst) */}}
+      {{- /* Cohiradia: Profilmenü mit Darstellung (Hell/Dunkel) und Anmeldestatus. Ersetzt Docsys theme-toggler. */}}
       <li class="nav-item td-navbar__auth">
         {{ partial "navbar-auth.html" . -}}
       </li>

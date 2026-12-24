@@ -130,28 +130,51 @@ table.bom-table {
   }
 }
 
-// Anmeldestatus in der Navigation (layouts/_partials/navbar-auth.html).
-// Abgemeldet und angemeldet ist es je ein Icon gleicher Breite. Der Platz ist von Anfang an
-// reserviert und der Inhalt bis zur Antwort unsichtbar, damit die Navigation nicht springt.
+// Profilmenü in der Navigation (layouts/_partials/navbar-auth.html):
+// Darstellung Hell/Dunkel/Auto und Anmeldestatus. Das Icon ist sofort sichtbar und gleich breit.
 .td-navbar__auth {
   display: flex;
   align-items: center;
-  min-width: 2.75rem;
-  visibility: hidden;
 
-  &.is-ready {
-    visibility: visible;
-  }
-
-  .td-navbar__auth-login,
   .td-navbar__auth-toggle {
     font-size: 1.2rem;
     line-height: 1;
   }
 
+  .td-navbar__auth-menu {
+    min-width: 14rem;
+  }
+
   .td-navbar__auth-name {
     font-weight: 600;
     white-space: nowrap;
+  }
+
+  .td-navbar__theme {
+    display: flex;
+    gap: 0.25rem;
+    padding: 0 0.75rem 0.25rem;
+  }
+
+  .td-navbar__theme-btn {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.15rem;
+    border: 1px solid var(--bs-border-color);
+    font-size: 0.75rem;
+
+    .bi {
+      width: 1rem;
+      height: 1rem;
+      fill: currentColor;
+    }
+
+    &.active {
+      border-color: var(--bs-primary);
+      color: var(--bs-primary);
+    }
   }
 
   [hidden] {

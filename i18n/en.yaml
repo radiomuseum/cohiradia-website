@@ -99,3 +99,8 @@ selection_guide_submit: → To the Selection Options
 # Sign-in (archive service)
 auth_sign_in: Sign in
 auth_sign_out: Sign out
+auth_menu: Profile and appearance
+theme_label: Appearance
+theme_light: Light
+theme_dark: Dark
+theme_auto: Auto

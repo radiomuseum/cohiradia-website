@@ -1,27 +1,56 @@
 {{- /*
-  Anmeldestatus in der Navigation als Personen-Icon. Login, Logout und Sitzung liegen beim Archiv-Dienst.
-  - Abgemeldet: Icon-Link "Anmelden".
-  - Angemeldet: Icon öffnet ein Dropdown mit Name und "Abmelden" (echtes POST-Formular).
-  Beide Zustände sind bis zur Antwort von /api/userinfo ausgeblendet. Beide sind gleich breit,
-  der Platz ist reserviert (siehe .td-navbar__auth in _styles_project.scss), die Navigation springt nicht.
+  Profilmenü in der Navigation: Personen-Icon mit Dropdown, für alle sichtbar.
+  - Darstellung Hell/Dunkel/Auto (ersetzt Docsys theme-toggler; Docsys dark-mode.js bindet die
+    Knöpfe über data-bs-theme-value und erwartet #bd-theme sowie .theme-icon-active).
+  - Anmeldung beim Archiv-Dienst: abgemeldet "Anmelden", angemeldet Name und "Abmelden" (echtes POST-Formular).
+    Die anmeldungsabhängigen Einträge sind bis zur Antwort von /api/userinfo ausgeblendet.
+    Das Icon selbst ist sofort da und ändert seine Breite nicht, die Navigation springt nicht.
 */ -}}
 {{- $archive := site.Params.archiveBaseUrl -}}
 {{- $lang := site.Language.Lang -}}
-<div class="td-navbar__auth-inner" id="navAuth"
+<svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+  <symbol id="circle-half" viewBox="0 0 16 16">
+    <path d="M8 15A7 7 0 1 0 8 1v14zm0 1A8 8 0 1 1 8 0a8 8 0 0 1 0 16z"/>
+  </symbol>
+  <symbol id="moon-stars-fill" viewBox="0 0 16 16">
+    <path d="M6 .278a.768.768 0 0 1 .08.858 7.208 7.208 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277.527 0 1.04-.055 1.533-.16a.787.787 0 0 1 .81.316.733.733 0 0 1-.031.893A8.349 8.349 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.752.752 0 0 1 6 .278z"/>
+    <path d="M10.794 3.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.734 1.734 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.734 1.734 0 0 0 9.310 6.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.734 1.734 0 0 0 1.097-1.097l.387-1.162zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.156 1.156 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.156 1.156 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732L13.863.1z"/>
+  </symbol>
+  <symbol id="sun-fill" viewBox="0 0 16 16">
+    <path d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z"/>
+  </symbol>
+</svg>
+<div class="dropdown td-navbar__auth-inner" id="navAuth"
      data-login-url="{{ $archive }}/view/login?lang={{ $lang }}">
-  <a class="nav-link td-navbar__auth-login" id="navAuthLogin" href="{{ $archive }}/view/login?lang={{ $lang }}"
-     title="{{ T "auth_sign_in" }}" aria-label="{{ T "auth_sign_in" }}" hidden>
-    <i class="fa-regular fa-circle-user" aria-hidden="true"></i>
-  </a>
-  <div class="dropdown td-navbar__auth-session" id="navAuthSession" hidden>
-    <button class="btn btn-link nav-link dropdown-toggle td-navbar__auth-toggle" type="button"
-            data-bs-toggle="dropdown" aria-expanded="false" id="navAuthToggle">
-      <i class="fa-solid fa-circle-user" aria-hidden="true"></i>
-    </button>
-    <div class="dropdown-menu dropdown-menu-end">
+  <button class="btn btn-link nav-link dropdown-toggle td-navbar__auth-toggle" type="button"
+          id="bd-theme" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false"
+          title="{{ T "auth_menu" }}" aria-label="{{ T "auth_menu" }}">
+    <i class="fa-regular fa-circle-user" id="navAuthIcon" aria-hidden="true"></i>
+    {{- /* Von dark-mode.js verlangt, hier nicht sichtbar. */}}
+    <svg class="d-none theme-icon-active"><use href="#circle-half"></use></svg>
+  </button>
+  <div class="dropdown-menu dropdown-menu-end td-navbar__auth-menu">
+    <div id="navAuthUser" hidden>
       <span class="dropdown-item-text td-navbar__auth-name" id="navAuthName"></span>
       <hr class="dropdown-divider">
-      <form method="post" action="{{ $archive }}/view/logout" class="m-0">
+    </div>
+
+    <span class="dropdown-header">{{ T "theme_label" }}</span>
+    <div class="td-navbar__theme" role="group" aria-label="{{ T "theme_label" }}">
+      {{- range slice (dict "v" "light" "i" "sun-fill" "t" "theme_light") (dict "v" "dark" "i" "moon-stars-fill" "t" "theme_dark") (dict "v" "auto" "i" "circle-half" "t" "theme_auto") }}
+      <button type="button" class="btn btn-sm td-navbar__theme-btn" data-bs-theme-value="{{ .v }}" aria-pressed="false">
+        <svg class="bi" aria-hidden="true"><use href="#{{ .i }}"></use></svg>
+        <span>{{ T .t }}</span>
+      </button>
+      {{- end }}
+    </div>
+
+    <div id="navAuthActions" hidden>
+      <hr class="dropdown-divider">
+      <a class="dropdown-item" id="navAuthLogin" href="{{ $archive }}/view/login?lang={{ $lang }}" hidden>
+        <i class="fa-solid fa-right-to-bracket me-1" aria-hidden="true"></i>{{ T "auth_sign_in" }}
+      </a>
+      <form method="post" action="{{ $archive }}/view/logout" class="m-0" id="navAuthLogout" hidden>
         <input type="hidden" name="next" value="">
         <button type="submit" class="dropdown-item">
           <i class="fa-solid fa-right-from-bracket me-1" aria-hidden="true"></i>{{ T "auth_sign_out" }}
@@ -37,19 +66,20 @@
     Cohiradia.userinfo.then(function (user) {
       var here = location.href;
       if (user.authenticated) {
-        var session = document.getElementById("navAuthSession");
-        session.querySelector('input[name="next"]').value = here;
         document.getElementById("navAuthName").textContent = user.name;
-        var toggle = document.getElementById("navAuthToggle");
-        toggle.title = user.name;
-        toggle.setAttribute("aria-label", user.name);
-        session.hidden = false;
+        document.getElementById("navAuthUser").hidden = false;
+        var logout = document.getElementById("navAuthLogout");
+        logout.querySelector('input[name="next"]').value = here;
+        logout.hidden = false;
+        var icon = document.getElementById("navAuthIcon");
+        icon.classList.replace("fa-regular", "fa-solid");
+        document.getElementById("bd-theme").title = user.name;
       } else {
         var login = document.getElementById("navAuthLogin");
         login.href = root.dataset.loginUrl + "&next=" + encodeURIComponent(here);
         login.hidden = false;
       }
-      root.parentNode.classList.add("is-ready");
+      document.getElementById("navAuthActions").hidden = false;
     });
   })();
 </script>
