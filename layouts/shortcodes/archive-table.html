@@ -66,7 +66,7 @@
         const years = Object.keys(entriesByYear).map(Number).sort((a, b) => b - a);
 
         if (years.length === 0) {
-          yearTabsContent.innerHTML = '<p class="text-muted">Keine Einträge gefunden.</p>';
+          yearTabsContent.innerHTML = `<p class="text-muted">${t.noEntries}</p>`;
           return;
         }
 
@@ -112,12 +112,20 @@
               hour: "2-digit",
               minute: "2-digit"
             });
-            row.innerHTML = `
-              <td><span class="text-muted text-nowrap">${formatted}</span></td>
-              <td><a href="${t.detailUrl}?id=${item.id}">${item.content}</a></td>
-              <td>${item.band}</td>
-              <td>${item.city ? `${item.country || ''} (${item.city})` : (item.country || '')}</td>
-            `;
+            // Werte aus der API nur als Text einsetzen, nie als HTML.
+            const dateCell = row.insertCell();
+            const dateSpan = document.createElement("span");
+            dateSpan.className = "text-muted text-nowrap";
+            dateSpan.textContent = formatted;
+            dateCell.appendChild(dateSpan);
+
+            const link = document.createElement("a");
+            link.href = `${t.detailUrl}?id=${encodeURIComponent(item.id)}`;
+            link.textContent = item.content ?? "";
+            row.insertCell().appendChild(link);
+
+            row.insertCell().textContent = item.band ?? "";
+            row.insertCell().textContent = item.city ? `${item.country || ''} (${item.city})` : (item.country || '');
             tbody.appendChild(row);
           });
           table.appendChild(tbody);

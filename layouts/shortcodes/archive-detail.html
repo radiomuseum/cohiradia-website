@@ -154,13 +154,13 @@
         preAmp: "Vorverstärker",
         remarks: "Bemerkungen",
         download: "Download",
-        downloadLabel: "Download (RFCorder, SDRUnoSDR#)",
+        downloadLabel: "Download (RFCorder, SDRuno, SDR#)",
         stations: "Radiostationen",
-        frequency: "Frequency",
+        frequency: "Frequenz",
         snr: "SNR",
-        country: "Country",
-        programme: "Programme",
-        txSite: "TX Site",
+        country: "Land",
+        programme: "Programm",
+        txSite: "Senderstandort",
         attachments: "Anhänge",
         noStations: "Keine Radiostationen in dieser Aufnahme gefunden.",
         redirectUrl: "/de/archiv"
@@ -183,7 +183,7 @@
         preAmp: "Pre-Amplifier",
         remarks: "Remarks",
         download: "Download",
-        downloadLabel: "Download (RFCorder, SDRUnoSDR#)",
+        downloadLabel: "Download (RFCorder, SDRuno, SDR#)",
         stations: "Radio Stations",
         frequency: "Frequency",
         snr: "SNR",
@@ -248,9 +248,11 @@
             attachments.forEach(att => {
               const li = document.createElement("li");
               const link = document.createElement("a");
+              // Nur http(s)-Links zulassen
+              if (!/^https?:\/\//i.test(att.url || "")) return;
               link.href = att.url;
               link.target = "_blank";
-              link.rel = "nofollow";
+              link.rel = "nofollow noopener";
               link.textContent = att.name;
               li.appendChild(link);
               list.appendChild(li);
@@ -297,13 +299,14 @@
         const tbody = table.querySelector("tbody");
         data["radio-stations"].forEach(item => {
           const row = document.createElement("tr");
-          row.innerHTML = `
-            <td>${item.frequency} kHz</td>
-            <td>${item.snr || '-'}</td>
-            <td>${item["country"] || '-'}</td>
-            <td>${item["programme"] || '-'}</td>
-            <td>${item["tx-site"] || '-'}</td>
-          `;
+          // Werte aus der API nur als Text einsetzen, nie als HTML.
+          [
+            `${item.frequency} kHz`,
+            item.snr || '-',
+            item["country"] || '-',
+            item["programme"] || '-',
+            item["tx-site"] || '-'
+          ].forEach(value => { row.insertCell().textContent = value; });
           tbody.appendChild(row);
         });
       } catch (error) {
