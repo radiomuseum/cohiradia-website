@@ -1,4 +1,4 @@
-{{- /* Kopie von Docsy v0.13.0 layouts/_partials/navbar.html, theme-toggler ersetzt durch das Profilmenü (navbar-auth.html). Bei Docsy-Updates abgleichen. */ -}}
+{{- /* Kopie von Docsy v0.13.0 layouts/_partials/navbar.html, Sprache und Profilmenü (navbar-auth.html, ersetzt theme-toggler) stehen in einem eigenen Block .td-navbar__tools ausserhalb der scrollenden Menüliste: auf dem Handy neben dem Titel, auf dem Desktop zwischen Menü und Suche. Bei Docsy-Updates abgleichen. */ -}}
 {{ $cover := and
     (.HasShortcode "blocks/cover")
     (not .Site.Params.ui.navbar_translucent_over_cover_disable)
@@ -7,7 +7,7 @@
 
 <nav class="td-navbar js-navbar-scroll
             {{- if $cover }} td-navbar-cover {{- end }}" data-bs-theme="dark">
-<div class="td-navbar-container container-fluid flex-column flex-md-row">
+<div class="td-navbar-container container-fluid">
   <a class="navbar-brand" href="{{ .Site.Home.RelPermalink }}">
     {{- /**/ -}}
     <span class="navbar-brand__logo navbar-logo">
@@ -54,17 +54,19 @@
         {{ partial "navbar-version-selector.html" . -}}
       </li>
       {{ end -}}
-      {{ if (gt (len .Site.Home.Translations) 0) -}}
-      <li class="nav-item td-navbar__lang-menu">
-        {{ partial "navbar-lang-selector.html" . -}}
-      </li>
-      {{ end -}}
-      {{- /* Cohiradia: Profilmenü mit Darstellung (Hell/Dunkel) und Anmeldestatus. Ersetzt Docsys theme-toggler. */}}
-      <li class="nav-item td-navbar__auth">
-        {{ partial "navbar-auth.html" . -}}
-      </li>
     </ul>
     <div class="scroll-indicator scroll-right"></div>
+  </div>
+  {{- /* Cohiradia: Sprache und Profilmenü (Darstellung Hell/Dunkel, Anmeldestatus) */}}
+  <div class="td-navbar__tools">
+    {{ if (gt (len .Site.Home.Translations) 0) -}}
+    <div class="td-navbar__lang-menu">
+      {{ partial "navbar-lang-selector.html" . -}}
+    </div>
+    {{ end -}}
+    <div class="td-navbar__auth">
+      {{ partial "navbar-auth.html" . -}}
+    </div>
   </div>
   <div class="d-none d-lg-block td-navbar__search">
     {{ partial "search-input.html" . }}

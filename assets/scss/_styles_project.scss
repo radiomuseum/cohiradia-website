@@ -172,8 +172,10 @@ table.bom-table {
     }
 
     &.active {
-      border-color: var(--bs-primary);
-      color: var(--bs-primary);
+      background-color: rgba(255, 255, 255, 0.15);
+      border-color: currentColor;
+      color: inherit;
+      font-weight: 600;
     }
   }
 
@@ -187,4 +189,67 @@ table.bom-table {
   display: flex;
   align-items: center;
   gap: 0.35rem;
+}
+
+// Navbar-Aufteilung (layouts/_partials/navbar.html):
+// Handy: Zeile 1 Titel links, Sprache und Profil rechts; Zeile 2 das scrollende Menü.
+// Desktop: Titel, Menü, Sprache und Profil, Suche in einer Zeile.
+.td-navbar .td-navbar-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+
+  .td-navbar__tools {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+
+    // Gleiche Farbe wie die Menülinks (die Docsy nur innerhalb .navbar-nav setzt)
+    .nav-link {
+      color: rgba(255, 255, 255, 0.55);
+
+      &:hover,
+      &:focus,
+      &.show {
+        color: #fff;
+      }
+    }
+  }
+
+  // Ist das Menü zu breit, entfernt Docsy (base.js, .navbar-is-overflowing) den Innenabstand,
+  // damit das Menü randlos scrollt. Titel und Werkzeuge bekommen dann eigenen Abstand.
+  &.navbar-is-overflowing {
+    .navbar-brand {
+      padding-left: 0.75rem;
+    }
+
+    .td-navbar__tools {
+      padding-right: 0.5rem;
+    }
+  }
+
+  @include media-breakpoint-down(md) {
+    .navbar-brand {
+      order: 1;
+      flex: 1 1 auto;
+      margin-right: 0;
+    }
+
+    .td-navbar__tools {
+      order: 2;
+    }
+
+    .td-navbar-nav-scroll {
+      order: 3;
+      flex: 0 0 100%;
+    }
+  }
+
+  @include media-breakpoint-up(md) {
+    flex-wrap: nowrap;
+
+    .td-navbar__tools {
+      margin-left: 0.5rem;
+    }
+  }
 }

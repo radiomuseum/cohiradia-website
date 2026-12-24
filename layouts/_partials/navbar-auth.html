@@ -23,7 +23,7 @@
 <div class="dropdown td-navbar__auth-inner" id="navAuth"
      data-login-url="{{ $archive }}/view/login?lang={{ $lang }}">
   <button class="btn btn-link nav-link dropdown-toggle td-navbar__auth-toggle" type="button"
-          id="bd-theme" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false"
+          id="bd-theme" data-bs-toggle="dropdown" data-bs-auto-close="outside" data-bs-popper-config='{"strategy":"fixed"}' aria-expanded="false"
           title="{{ T "auth_menu" }}" aria-label="{{ T "auth_menu" }}">
     <i class="fa-regular fa-circle-user" id="navAuthIcon" aria-hidden="true"></i>
     {{- /* Von dark-mode.js verlangt, hier nicht sichtbar. */}}

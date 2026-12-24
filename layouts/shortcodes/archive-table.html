@@ -129,7 +129,11 @@
             tbody.appendChild(row);
           });
           table.appendChild(tbody);
-          pane.appendChild(table);
+          // Auf schmalen Bildschirmen horizontal scrollbar statt abgeschnitten
+          const scroller = document.createElement("div");
+          scroller.className = "table-responsive";
+          scroller.appendChild(table);
+          pane.appendChild(scroller);
           yearTabsContent.appendChild(pane);
         });
       } catch (error) {
