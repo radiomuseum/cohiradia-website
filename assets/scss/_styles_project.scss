@@ -131,46 +131,58 @@ table.bom-table {
 }
 
 // Anmeldestatus in der Navigation (layouts/_partials/navbar-auth.html).
-// Platz ist von Anfang an reserviert und der Inhalt bis zur Antwort unsichtbar,
-// damit die Navigation nicht springt.
+// Abgemeldet und angemeldet ist es je ein Icon gleicher Breite. Der Platz ist von Anfang an
+// reserviert und der Inhalt bis zur Antwort unsichtbar, damit die Navigation nicht springt.
 .td-navbar__auth {
   display: flex;
   align-items: center;
-  min-width: 11rem;
+  min-width: 2.75rem;
   visibility: hidden;
 
   &.is-ready {
     visibility: visible;
   }
 
-  .td-navbar__auth-inner,
-  .td-navbar__auth-session {
-    display: flex;
-    align-items: center;
-    gap: 0.4rem;
-    margin: 0;
-  }
-
   .td-navbar__auth-login,
-  .td-navbar__auth-name,
-  .td-navbar__auth-logout {
-    white-space: nowrap;
+  .td-navbar__auth-toggle {
+    font-size: 1.2rem;
+    line-height: 1;
   }
 
   .td-navbar__auth-name {
-    max-width: 7rem;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    color: var(--bs-navbar-color, rgba(255, 255, 255, 0.75));
-  }
-
-  .td-navbar__auth-logout {
-    padding: 0;
-    border: 0;
-    text-decoration: none;
+    font-weight: 600;
+    white-space: nowrap;
   }
 
   [hidden] {
     display: none !important;
+  }
+}
+
+// Sprachumschalter "DE | EN" (layouts/_partials/navbar-lang-selector.html)
+.td-lang-switch {
+  display: flex;
+  align-items: center;
+
+  .td-lang-switch__item {
+    padding-left: 0.3rem;
+    padding-right: 0.3rem;
+  }
+
+  .td-lang-switch__item.active {
+    font-weight: 700;
+  }
+
+  .td-lang-switch__item:not(.active) {
+    opacity: 0.7;
+
+    &:hover,
+    &:focus {
+      opacity: 1;
+    }
+  }
+
+  .td-lang-switch__sep {
+    opacity: 0.4;
   }
 }

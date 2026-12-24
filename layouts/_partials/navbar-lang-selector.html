@@ -1,0 +1,24 @@
+{{- /*
+  Ersetzt Docsys Sprach-Dropdown durch "DE | EN". Ein Klick wechselt direkt zur Übersetzung der Seite,
+  ohne Übersetzung zur Startseite der Sprache.
+*/ -}}
+<div class="td-lang-switch">
+  {{- range $i, $lang := sort site.Languages "Weight" "desc" }}
+    {{- if $i }}<span class="td-lang-switch__sep" aria-hidden="true">|</span>{{ end }}
+    {{- if eq $lang.Lang site.Language.Lang }}
+      <span class="nav-link td-lang-switch__item active" aria-current="true" title="{{ $lang.LanguageName }}">{{ $lang.Lang | upper }}</span>
+    {{- else }}
+      {{- $href := printf "/%s/" $lang.Lang }}
+      {{- range first 1 (where $.Translations "Language.Lang" $lang.Lang) }}{{ $href = .RelPermalink }}{{ end }}
+      <a class="nav-link td-lang-switch__item" href="{{ $href }}" hreflang="{{ $lang.Lang }}" lang="{{ $lang.Lang }}" title="{{ $lang.LanguageName }}">{{ $lang.Lang | upper }}</a>
+    {{- end }}
+  {{- end }}
+</div>
+<script>
+  // Query-String mitnehmen, z. B. ?id= auf der Detailseite einer Aufnahme.
+  if (location.search) {
+    document.querySelectorAll(".td-lang-switch a.td-lang-switch__item").forEach(function (a) {
+      a.href = a.getAttribute("href") + location.search;
+    });
+  }
+</script>
