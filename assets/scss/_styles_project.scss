@@ -182,30 +182,9 @@ table.bom-table {
   }
 }
 
-// Sprachumschalter "DE | EN" (layouts/_partials/navbar-lang-selector.html)
-.td-lang-switch {
+// Sprachauswahl als kompaktes Dropdown "🌐 DE" (layouts/_partials/navbar-lang-selector.html)
+.td-lang-menu__toggle {
   display: flex;
   align-items: center;
-
-  .td-lang-switch__item {
-    padding-left: 0.3rem;
-    padding-right: 0.3rem;
-  }
-
-  .td-lang-switch__item.active {
-    font-weight: 700;
-  }
-
-  .td-lang-switch__item:not(.active) {
-    opacity: 0.7;
-
-    &:hover,
-    &:focus {
-      opacity: 1;
-    }
-  }
-
-  .td-lang-switch__sep {
-    opacity: 0.4;
-  }
+  gap: 0.35rem;
 }
