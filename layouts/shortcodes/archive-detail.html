@@ -89,13 +89,6 @@
     </div>
     <div class="col-md-9" id="detailRemarks"></div>
   </div>
-  <div class="row">
-    <div class="col-md-3">
-      <strong id="labelUploadedBy"></strong>
-    </div>
-    <div class="col-md-9" id="detailUploadedBy">
-    </div>
-  </div>
   <div class="row d-none" id="attachmentsRow">
     <div class="col-md-3">
       <strong id="labelAttachments"></strong>
@@ -160,7 +153,6 @@
         filters: "Filter",
         preAmp: "Vorverstärker",
         remarks: "Bemerkungen",
-        uploadedBy: "Hochgeladen von",
         download: "Download",
         downloadLabel: "Download (RFCorder, SDRUnoSDR#)",
         stations: "Radiostationen",
@@ -190,7 +182,6 @@
         filters: "Filters",
         preAmp: "Pre-Amplifier",
         remarks: "Remarks",
-        uploadedBy: "Uploaded by",
         download: "Download",
         downloadLabel: "Download (RFCorder, SDRUnoSDR#)",
         stations: "Radio Stations",
@@ -228,7 +219,6 @@
       document.getElementById("labelFilters").textContent = t.filters;
       document.getElementById("labelPreAmp").textContent = t.preAmp;
       document.getElementById("labelRemarks").textContent = t.remarks;
-      document.getElementById("labelUploadedBy").textContent = t.uploadedBy;
       document.getElementById("labelAttachments").textContent = t.attachments;
       document.getElementById("labelDownload").textContent = t.download;
       document.getElementById("downloadLink").textContent = t.downloadLabel;
@@ -291,8 +281,7 @@
           'detailEncoding': data["encoding"],
           'detailFilters': data["filters"],
           'detailPreAmp': data["preamp-settings"],
-          'detailRemarks': data["remark"],
-          'detailUploadedBy': Cohiradia.users[data["upload-user-fk"] || 0]
+          'detailRemarks': data["remark"]
         };
 
         Object.entries(fields).forEach(([id, value]) => setField(id, value));
