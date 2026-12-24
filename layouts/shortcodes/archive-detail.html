@@ -248,9 +248,10 @@
 
         document.getElementById("downloadLink").href = `${Cohiradia.baseUrl}/view/recordings/${id}`;
 
-        // Attachments are optional: the endpoint returns 404 when there are none
-        fetch(`${Cohiradia.baseUrl}/api/metadata/${id}/attachments`)
-          .then(res => res.ok ? res.json() : [])
+        // Attachments are optional, and only signed-in users can open them
+        Cohiradia.userinfo
+          .then(user => user.authenticated ? fetch(`${Cohiradia.baseUrl}/api/metadata/${id}/attachments`) : null)
+          .then(res => res && res.ok ? res.json() : [])
           .then(attachments => {
             if (!Array.isArray(attachments) || attachments.length === 0) return;
             const list = document.getElementById("attachmentsList");
